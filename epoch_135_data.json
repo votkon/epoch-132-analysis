@@ -1,0 +1,3197 @@
+{
+  "epoch_id": 135,
+  "total_participants": 531,
+  "mean_confirmation_ratio": 0.9248781624472594,
+  "median_confirmation_ratio": 1.0,
+  "std_confirmation_ratio": 0.15540115210882272,
+  "percent_below_50": 2.824858757062147,
+  "percent_in_25_50_range": 2.4482109227871938,
+  "participants": [
+    {
+      "address": "gonka10000uv63da0ee5drk26erkwrvcmpmj7kg6kw48",
+      "base_weight": 6648,
+      "confirmation_weight": 6648,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10003spukrualhl3h80k9x5m9vrmvlmp8kf4t4w",
+      "base_weight": 7623,
+      "confirmation_weight": 7623,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka100092zwvcksslturgx39lzwy6ztjxuttt3spej",
+      "base_weight": 4936,
+      "confirmation_weight": 4936,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1000937gjpju4udj2wlj3yld0lcw024tp0ztqew",
+      "base_weight": 7895,
+      "confirmation_weight": 7895,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10009skl232h4c94st5ar3j3c2e34cfk2cpgrj0",
+      "base_weight": 5351,
+      "confirmation_weight": 5351,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1000hqfkcp3cs0fq4r78vvpkjlv5n4x4sdgcv7v",
+      "base_weight": 5100,
+      "confirmation_weight": 5100,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1000xmydnfvphwy4n5yww4ex6nwk9mqslf2gnhs",
+      "base_weight": 4439,
+      "confirmation_weight": 4439,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1000y038g5sqz6ewnq6f6ktl3xx07fmezc3zrng",
+      "base_weight": 3633,
+      "confirmation_weight": 3633,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka100k8hr43z5vp0fnyc94m7lum6mj4st6vksxz8s",
+      "base_weight": 15791,
+      "confirmation_weight": 15258,
+      "confirmation_ratio": 0.966246596162371
+    },
+    {
+      "address": "gonka109g8dnt43nj45xhg83jyjt5f2ywz336w36qzyl",
+      "base_weight": 7588,
+      "confirmation_weight": 6515,
+      "confirmation_ratio": 0.8585925144965736
+    },
+    {
+      "address": "gonka10ekkjpyfad6265m2502d4tp3n8yp9n0d7rlzk4",
+      "base_weight": 3840,
+      "confirmation_weight": 3840,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10etnufq85u67k075yuxq6h3rzwlcln5rffhlyx",
+      "base_weight": 2807,
+      "confirmation_weight": 2807,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10jrlgh9yege62d3wnytkgamdgjyqs9xpjxm32n",
+      "base_weight": 6126,
+      "confirmation_weight": 5563,
+      "confirmation_ratio": 0.9080966372837088
+    },
+    {
+      "address": "gonka10mmdjau4dnj8krs7sh7t7635ttnmq9u3vqgz09",
+      "base_weight": 1754,
+      "confirmation_weight": 896,
+      "confirmation_ratio": 0.5108323831242874
+    },
+    {
+      "address": "gonka10r5p7vd7sw6tthp0nuld8yajvpgufamrd63epk",
+      "base_weight": 6306,
+      "confirmation_weight": 3786,
+      "confirmation_ratio": 0.6003805899143673
+    },
+    {
+      "address": "gonka10r7l6unulyg0wtk8kl980k7fpvjskxuxdtnt7t",
+      "base_weight": 629,
+      "confirmation_weight": 629,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10vh6xfdrksy7npapnhs6pnwmd3ldpxgl8n2gdd",
+      "base_weight": 15650,
+      "confirmation_weight": 10244,
+      "confirmation_ratio": 0.6545686900958466
+    },
+    {
+      "address": "gonka122dtadquy0ayf6nzx7thg6643w7cv0fcnqssq6",
+      "base_weight": 4694,
+      "confirmation_weight": 2710,
+      "confirmation_ratio": 0.5773327652322113
+    },
+    {
+      "address": "gonka1270mrwh27pgnrtmmsmyy5rsq2h8ug6l4zvg4cu",
+      "base_weight": 3739,
+      "confirmation_weight": 3499,
+      "confirmation_ratio": 0.935811714362129
+    },
+    {
+      "address": "gonka12fnudtsmw6heu6t982rnk8c5lgpgz4wmvwd75s",
+      "base_weight": 5140,
+      "confirmation_weight": 3435,
+      "confirmation_ratio": 0.6682879377431906
+    },
+    {
+      "address": "gonka12gmwdxjwyqs8y2cxjzrnza8jtf2pyp34udp893",
+      "base_weight": 3932,
+      "confirmation_weight": 3932,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka12gwxa8vcvahyd4ygcxp4624ywaw98wp953wuva",
+      "base_weight": 7565,
+      "confirmation_weight": 3325,
+      "confirmation_ratio": 0.43952412425644416
+    },
+    {
+      "address": "gonka12p5ausvgfg5m9d8t47pvm4j7wd0vzfflv7s88n",
+      "base_weight": 3995,
+      "confirmation_weight": 3995,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka12pwvrkm7vqkme62y0u6pgms79w8eqyt57s2vcx",
+      "base_weight": 41430,
+      "confirmation_weight": 41430,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1338kw8rwv6qlujzrgfacce3ej6emekzjwudrge",
+      "base_weight": 41842,
+      "confirmation_weight": 37923,
+      "confirmation_ratio": 0.9063381291525262
+    },
+    {
+      "address": "gonka135jr9e2gyzq5lfqvc9tq8n0k3c398dgmmwy835",
+      "base_weight": 5367,
+      "confirmation_weight": 2791,
+      "confirmation_ratio": 0.5200298118129308
+    },
+    {
+      "address": "gonka1362yedf9k0xpce8y30xg4g4e2mmgvstaf856qd",
+      "base_weight": 4335,
+      "confirmation_weight": 3746,
+      "confirmation_ratio": 0.8641291810841983
+    },
+    {
+      "address": "gonka13jw6k5lleqepjyjsm8r4lhrfnn955h8wrexdz2",
+      "base_weight": 599,
+      "confirmation_weight": 442,
+      "confirmation_ratio": 0.7378964941569283
+    },
+    {
+      "address": "gonka13xpjvala86d3y6jdjpnfk56ptjawq29t4gprtx",
+      "base_weight": 379,
+      "confirmation_weight": 308,
+      "confirmation_ratio": 0.8126649076517151
+    },
+    {
+      "address": "gonka1450wvd5uugfj7gru4heut5ulnneunplvxs995e",
+      "base_weight": 7172,
+      "confirmation_weight": 3689,
+      "confirmation_ratio": 0.5143614054657
+    },
+    {
+      "address": "gonka14c0vannxsak0qq4lpmr5qkn40gcfmcvnyu4z2r",
+      "base_weight": 87134,
+      "confirmation_weight": 81098,
+      "confirmation_ratio": 0.9307273854063856
+    },
+    {
+      "address": "gonka14cu38xpsd8pz5zdkkzwf0jwtpc0vv309ake364",
+      "base_weight": 43194,
+      "confirmation_weight": 33870,
+      "confirmation_ratio": 0.7841366856507849
+    },
+    {
+      "address": "gonka14pdvgt025fwkf38cr74hhcj2nfl98c044tswya",
+      "base_weight": 6182,
+      "confirmation_weight": 3641,
+      "confirmation_ratio": 0.5889679715302492
+    },
+    {
+      "address": "gonka14rv62lyedvmmghs78qc4yymdtas6rdz3wjupty",
+      "base_weight": 257,
+      "confirmation_weight": 257,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka14ued4vcdeluj9v9vmsmteap7vtg7t50640hvmf",
+      "base_weight": 39146,
+      "confirmation_weight": 32750,
+      "confirmation_ratio": 0.8366116589178971
+    },
+    {
+      "address": "gonka14vypx85sx0qd4aajmzklhy6s0ygftf57zafd8a",
+      "base_weight": 5832,
+      "confirmation_weight": 3590,
+      "confirmation_ratio": 0.6155692729766804
+    },
+    {
+      "address": "gonka155cnj622zfdl64f23ljmk2tzv7tewl6fp4m2hl",
+      "base_weight": 104305,
+      "confirmation_weight": 101546,
+      "confirmation_ratio": 0.9735487272901586
+    },
+    {
+      "address": "gonka15fpzwc7d2z3r4y5475p6k7uqknnkj38gsus3d9",
+      "base_weight": 117,
+      "confirmation_weight": 117,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka15nkz4dxslphkty92y0c8m9umule32g9n5e5wvm",
+      "base_weight": 6581,
+      "confirmation_weight": 3741,
+      "confirmation_ratio": 0.5684546421516486
+    },
+    {
+      "address": "gonka15vunu0new53m83ccvfcmkf84v7q4s8ldsjfu4y",
+      "base_weight": 5677,
+      "confirmation_weight": 3215,
+      "confirmation_ratio": 0.5663202395631496
+    },
+    {
+      "address": "gonka15ye48c3rp57hwt9t6tzc6h0t5sh88zvj0yznwn",
+      "base_weight": 54973,
+      "confirmation_weight": 51068,
+      "confirmation_ratio": 0.9289651283357284
+    },
+    {
+      "address": "gonka160q92s7d63d3gtcx5lmdxu92uf8fjqut0v622k",
+      "base_weight": 6361,
+      "confirmation_weight": 3728,
+      "confirmation_ratio": 0.5860713724257193
+    },
+    {
+      "address": "gonka16324l7r5jllqjm7e5wlf2h44cr3dsmjj8a6py7",
+      "base_weight": 4865,
+      "confirmation_weight": 3415,
+      "confirmation_ratio": 0.7019527235354573
+    },
+    {
+      "address": "gonka1679j5jww67exhkzdvsdw0n7ak7ukyszhy0mny6",
+      "base_weight": 1058,
+      "confirmation_weight": 807,
+      "confirmation_ratio": 0.7627599243856332
+    },
+    {
+      "address": "gonka167m8t885t8j4wr8qmh652x9d2jvhtdk4f367fd",
+      "base_weight": 41523,
+      "confirmation_weight": 41523,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka16cstfwxnuv08zpyalmv38e48crhe8a9pft7etg",
+      "base_weight": 6181,
+      "confirmation_weight": 3662,
+      "confirmation_ratio": 0.5924607668662029
+    },
+    {
+      "address": "gonka16g6lr5tzelh4m66gxf5hlvcjf0drcwnyse7yau",
+      "base_weight": 2800,
+      "confirmation_weight": 2800,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka16gu0el3h5p572lswsmldyg358apqphcxsdfuq2",
+      "base_weight": 3778,
+      "confirmation_weight": 3778,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka16sthutkxgr88vlkgvqak2h7pdt76fcznfz6w43",
+      "base_weight": 4332,
+      "confirmation_weight": 3577,
+      "confirmation_ratio": 0.8257156048014774
+    },
+    {
+      "address": "gonka16uc05mvmja22zxgljh6fs82533w805h5ya3nzg",
+      "base_weight": 3723,
+      "confirmation_weight": 3405,
+      "confirmation_ratio": 0.9145850120870266
+    },
+    {
+      "address": "gonka1707yvgk9wgpzrp35wd84mcps4pujelx36n5du9",
+      "base_weight": 6160,
+      "confirmation_weight": 3789,
+      "confirmation_ratio": 0.6150974025974026
+    },
+    {
+      "address": "gonka172esz53695ykvv038y8mvdfc6mkk2q0dgfmjks",
+      "base_weight": 91872,
+      "confirmation_weight": 85977,
+      "confirmation_ratio": 0.9358346394984326
+    },
+    {
+      "address": "gonka178p3vw9zxs885l4a29g3sep0v9uplfq4pzvmrq",
+      "base_weight": 23649,
+      "confirmation_weight": 17100,
+      "confirmation_ratio": 0.7230749714575669
+    },
+    {
+      "address": "gonka17amsnz2csvjwt3rdezys6gj7wggexxwtwt03a9",
+      "base_weight": 2281,
+      "confirmation_weight": 1786,
+      "confirmation_ratio": 0.7829899167032004
+    },
+    {
+      "address": "gonka17ftklmd8esnj47nr7dg7c5c6wujvqxqjv03774",
+      "base_weight": 5277,
+      "confirmation_weight": 2940,
+      "confirmation_ratio": 0.557134735645253
+    },
+    {
+      "address": "gonka17mw34tnvce5jg8s2lrn07556guh7yj25dgm4pf",
+      "base_weight": 6468,
+      "confirmation_weight": 3362,
+      "confirmation_ratio": 0.5197897340754484
+    },
+    {
+      "address": "gonka17t9elrdnnzqd5q2w240ue47tn253gjuhpkflwx",
+      "base_weight": 11464,
+      "confirmation_weight": 9627,
+      "confirmation_ratio": 0.8397592463363573
+    },
+    {
+      "address": "gonka17u6cwzx6f9jkngqllyw4z7fylwyymgvgv6gkj8",
+      "base_weight": 626,
+      "confirmation_weight": 626,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka17w5kpa57jtqnqy7wdp5d03jkjmk0vjwdpp5xmg",
+      "base_weight": 3767,
+      "confirmation_weight": 3767,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka180h3x4dv834pyn2ua3k596hrsk7d2l5utljtg6",
+      "base_weight": 3900,
+      "confirmation_weight": 3653,
+      "confirmation_ratio": 0.9366666666666666
+    },
+    {
+      "address": "gonka184jz8ja5gqkr3kt98a3a4syyypwj07j0qngukg",
+      "base_weight": 154,
+      "confirmation_weight": 111,
+      "confirmation_ratio": 0.7207792207792207
+    },
+    {
+      "address": "gonka18fgyw8c7deqkk4zq8n9efgrwjjypdrd7cskv48",
+      "base_weight": 3641,
+      "confirmation_weight": 3414,
+      "confirmation_ratio": 0.9376544905245812
+    },
+    {
+      "address": "gonka18nzvzzync0v9q73ka2jsh05ptmhda73t8g6gzl",
+      "base_weight": 71610,
+      "confirmation_weight": 71289,
+      "confirmation_ratio": 0.9955173858399665
+    },
+    {
+      "address": "gonka18v2az8fn2z28ykxu7zyc09crqdmjuldmnag0g2",
+      "base_weight": 48617,
+      "confirmation_weight": 48333,
+      "confirmation_ratio": 0.9941584219511693
+    },
+    {
+      "address": "gonka18xpmr5v362gwvxlq78twhg7ht07wu4kzdqu4y2",
+      "base_weight": 4328,
+      "confirmation_weight": 3649,
+      "confirmation_ratio": 0.8431146025878004
+    },
+    {
+      "address": "gonka18zgw37evwkpes7redzgh79pjy77rkv5hx4xpz7",
+      "base_weight": 3687,
+      "confirmation_weight": 3687,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1948n747ayualpznexxchnx95pdnpu25mph804e",
+      "base_weight": 107,
+      "confirmation_weight": 107,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka19ayh77ndf2k8ps2992vf6n70emsq09ngxuvqh9",
+      "base_weight": 429,
+      "confirmation_weight": 429,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka19c58vpkdx4gyh6jqzwuhdt7mky534c939fhqg3",
+      "base_weight": 319,
+      "confirmation_weight": 319,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka19g7jp7tcpnh9ul6gkr3kdc3lmcy55w6swvql0f",
+      "base_weight": 110,
+      "confirmation_weight": 110,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka19hfr9trsvue37wfn7tpaqjlp6sdjhyzvyecyw7",
+      "base_weight": 199,
+      "confirmation_weight": 199,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka19pve9p3eth8j7ssv7k4f57lljrtjtl6mjgnuxq",
+      "base_weight": 13449,
+      "confirmation_weight": 13449,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka19rd75sm0zeh2cmnepmg79ffn00jtpsdw2zj495",
+      "base_weight": 3563,
+      "confirmation_weight": 3563,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1a2hgufj4f8d307cfa8n4kc8xts56rtnvsxydkz",
+      "base_weight": 4078,
+      "confirmation_weight": 4078,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1a32tfg0a3xe7zer9m3ttuxr57wdffpc82qnacq",
+      "base_weight": 301,
+      "confirmation_weight": 301,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1a357vdludl6kpmx0c7cstf3vc0muu7t7ltw8sd",
+      "base_weight": 4258,
+      "confirmation_weight": 3720,
+      "confirmation_ratio": 0.8736496007515265
+    },
+    {
+      "address": "gonka1aev99sylsnfzyu2dwlnw6f9lugjkvav7kxqp0k",
+      "base_weight": 1727,
+      "confirmation_weight": 309,
+      "confirmation_ratio": 0.1789229878401853
+    },
+    {
+      "address": "gonka1aevup75mz4q3vd89ljkqjlrkxvfpwk3dtvtvq2",
+      "base_weight": 6495,
+      "confirmation_weight": 3637,
+      "confirmation_ratio": 0.5599692070823711
+    },
+    {
+      "address": "gonka1ap3tj4grfc000wqyxw8hna7aa96xkd65gfq4fs",
+      "base_weight": 4495,
+      "confirmation_weight": 4495,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1apnzzz6wlpevze3vzsmk7n0vp6az5609magdf6",
+      "base_weight": 7665,
+      "confirmation_weight": 3802,
+      "confirmation_ratio": 0.4960208741030659
+    },
+    {
+      "address": "gonka1apw5tzk6a3l9hdpdx5q9v2leehvz5rvvw44x8s",
+      "base_weight": 51646,
+      "confirmation_weight": 48335,
+      "confirmation_ratio": 0.9358904852263487
+    },
+    {
+      "address": "gonka1aun6f73uq2r5fujk38xe0tww980r6a0lz6a45g",
+      "base_weight": 116246,
+      "confirmation_weight": 112892,
+      "confirmation_ratio": 0.9711473943189443
+    },
+    {
+      "address": "gonka1ax52nxfepvshvatstyd3t3v56feaph24xzzf79",
+      "base_weight": 4313,
+      "confirmation_weight": 4313,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1c3wplss6ju6fc5mhp0dg4lc7lhvkyrvjg28ejl",
+      "base_weight": 5560,
+      "confirmation_weight": 2361,
+      "confirmation_ratio": 0.4246402877697842
+    },
+    {
+      "address": "gonka1ccgvme9cpkwqes65jqgcmy09dtze9cp933cm0p",
+      "base_weight": 43338,
+      "confirmation_weight": 34403,
+      "confirmation_ratio": 0.7938298952420508
+    },
+    {
+      "address": "gonka1cjvdez8e6mwjxg0e3g7rrds9ezm9c7kemlu3g7",
+      "base_weight": 4026,
+      "confirmation_weight": 4026,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1clm58yldg7zp7dmuwrqyh4quqt339qr3q8fajm",
+      "base_weight": 4231,
+      "confirmation_weight": 4015,
+      "confirmation_ratio": 0.9489482391869535
+    },
+    {
+      "address": "gonka1cmlns93pn4ddkn9rz4lqcedjacwg6t6vxcdzjk",
+      "base_weight": 3713,
+      "confirmation_weight": 3713,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1cn7jka3lx0ex0dxwdcfeaxkqfjl2as080mx90k",
+      "base_weight": 4270,
+      "confirmation_weight": 4270,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1cpjcdc97u67m3x35hjj8znuvq37pldfsatmcd6",
+      "base_weight": 4242,
+      "confirmation_weight": 4242,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1cq9f8uc3hz39qtuf3q77r5kv2y2hy52ehmmvy6",
+      "base_weight": 6994,
+      "confirmation_weight": 3889,
+      "confirmation_ratio": 0.5560480411781527
+    },
+    {
+      "address": "gonka1crsq8zatznue5t6mw4ezrgvw4rtre2paw6lfs3",
+      "base_weight": 2777,
+      "confirmation_weight": 2471,
+      "confirmation_ratio": 0.889809146561037
+    },
+    {
+      "address": "gonka1cs744mzemn5h8p2e7c0zkc67sgdd5p8es3qe9v",
+      "base_weight": 11336,
+      "confirmation_weight": 11336,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1cz5pcp5wfnkkahasj9vge9snpvl8ayz5nvu8z5",
+      "base_weight": 5321,
+      "confirmation_weight": 2393,
+      "confirmation_ratio": 0.4497274948317985
+    },
+    {
+      "address": "gonka1d7fl3tfcjj52uavnfsalmydtdn3uvqvs2wph58",
+      "base_weight": 15838,
+      "confirmation_weight": 9527,
+      "confirmation_ratio": 0.6015279707033716
+    },
+    {
+      "address": "gonka1d8v8s56a27wrjc0gfj4c0vafq67j2ddhr7n5k7",
+      "base_weight": 5747,
+      "confirmation_weight": 2686,
+      "confirmation_ratio": 0.4673742822342091
+    },
+    {
+      "address": "gonka1djqnccng4mece9p7kpyh588thq6hzt3vk2fmln",
+      "base_weight": 4438,
+      "confirmation_weight": 4438,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1dms4wtzer5zjx32c3grc5twksd8kdp0ut952g7",
+      "base_weight": 8011,
+      "confirmation_weight": 4064,
+      "confirmation_ratio": 0.5073024591187117
+    },
+    {
+      "address": "gonka1dzk7rawvnkfwfptkzhdf7dh5s4xsqfml72tmcy",
+      "base_weight": 4922,
+      "confirmation_weight": 3978,
+      "confirmation_ratio": 0.8082080455099553
+    },
+    {
+      "address": "gonka1e8d0gt4d3u565208jjn035a6h3nvxzwtc4w8j9",
+      "base_weight": 5585,
+      "confirmation_weight": 2433,
+      "confirmation_ratio": 0.43563115487914056
+    },
+    {
+      "address": "gonka1ea4hhgnahtu4g0zzpmz2p8elcyx7x99hamk0x4",
+      "base_weight": 7991,
+      "confirmation_weight": 3773,
+      "confirmation_ratio": 0.4721561756976599
+    },
+    {
+      "address": "gonka1equqcel7hzlu07ekt7tep62yh23wp0cc2ryqyr",
+      "base_weight": 4280,
+      "confirmation_weight": 4280,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1evnq82x3j2mpf9a7mgrtuav2r2v635q7ekt96g",
+      "base_weight": 6150,
+      "confirmation_weight": 3464,
+      "confirmation_ratio": 0.5632520325203252
+    },
+    {
+      "address": "gonka1ewlwawmd4z42daay08hspv45nmzlvffw0ums94",
+      "base_weight": 4230,
+      "confirmation_weight": 4230,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1f0u3y2wneer8zhz3ypw4x54h38cpa0qsy8ts3e",
+      "base_weight": 2305,
+      "confirmation_weight": 2052,
+      "confirmation_ratio": 0.8902386117136659
+    },
+    {
+      "address": "gonka1f7d43z2qpcv07huwf3qjj4zpssvx6080a357wh",
+      "base_weight": 80803,
+      "confirmation_weight": 77882,
+      "confirmation_ratio": 0.9638503520908878
+    },
+    {
+      "address": "gonka1fezpsxrwms4njwkskesu0s5t8wl46ueegk5s3p",
+      "base_weight": 335,
+      "confirmation_weight": 335,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1fjrq7m6xy9wpmm88vr63d08ps8dt9em38lhq08",
+      "base_weight": 6984,
+      "confirmation_weight": 3568,
+      "confirmation_ratio": 0.5108820160366552
+    },
+    {
+      "address": "gonka1fs4fapsf05qf3992m92ac3cl38uzh56vev4806",
+      "base_weight": 613,
+      "confirmation_weight": 384,
+      "confirmation_ratio": 0.6264274061990212
+    },
+    {
+      "address": "gonka1fvyenm5ms57hmyze8yl659c8ljg4r89nlwap9u",
+      "base_weight": 540,
+      "confirmation_weight": 540,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1g47tma3ruze3dtk36ru97pcn6yp0ffcyws5dr6",
+      "base_weight": 777,
+      "confirmation_weight": 489,
+      "confirmation_ratio": 0.6293436293436293
+    },
+    {
+      "address": "gonka1g8v99pzkqhc752fvh7fkn3vxznrgrx7pdraa7m",
+      "base_weight": 3681,
+      "confirmation_weight": 2047,
+      "confirmation_ratio": 0.5560988861722358
+    },
+    {
+      "address": "gonka1gkdl40hfau92xwh39updqzzrpllaqv7fjanhlm",
+      "base_weight": 111,
+      "confirmation_weight": 111,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1h583klq89w5m39tt832clppkfx807av7m07656",
+      "base_weight": 714,
+      "confirmation_weight": 481,
+      "confirmation_ratio": 0.6736694677871149
+    },
+    {
+      "address": "gonka1jrkf560tvgqw3f9z4axs9da34lgnrd396e3rs0",
+      "base_weight": 15936,
+      "confirmation_weight": 15936,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1k3lva2jsxu5qx30f65yxdlcey8d6f3unmy2gks",
+      "base_weight": 6318,
+      "confirmation_weight": 3632,
+      "confirmation_ratio": 0.5748654637543527
+    },
+    {
+      "address": "gonka1k3xh9h66ye5pdgv2v94xhf7paz445e7qwraz7h",
+      "base_weight": 43914,
+      "confirmation_weight": 43914,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1k9ser0a6lr23rqt843z6w0e03us4lp6af546fg",
+      "base_weight": 1158,
+      "confirmation_weight": 589,
+      "confirmation_ratio": 0.5086355785837651
+    },
+    {
+      "address": "gonka1kjrvy4xme4ctepdjspjdw677nmvdwlps4hl5h8",
+      "base_weight": 1377,
+      "confirmation_weight": 1377,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ktl3kkn9l68c9amanu8u4868mcjmtsr5tgzmjk",
+      "base_weight": 4306,
+      "confirmation_weight": 3552,
+      "confirmation_ratio": 0.8248954946586159
+    },
+    {
+      "address": "gonka1l45efpupwqw9uky3gjwy35mwae9jwgffuqpm7s",
+      "base_weight": 13764,
+      "confirmation_weight": 13259,
+      "confirmation_ratio": 0.9633100842778262
+    },
+    {
+      "address": "gonka1lh0danzlvxm5qtaly7myqd3n5sus0fq92n8shx",
+      "base_weight": 8840,
+      "confirmation_weight": 7356,
+      "confirmation_ratio": 0.8321266968325792
+    },
+    {
+      "address": "gonka1llxvtg0657ldmqn4l3t0ag496ff355j5kawagy",
+      "base_weight": 26469,
+      "confirmation_weight": 22926,
+      "confirmation_ratio": 0.8661453020514565
+    },
+    {
+      "address": "gonka1lmh6fy92ac2wldnpugg3t3xhp8lnqzgq0j0efg",
+      "base_weight": 19867,
+      "confirmation_weight": 13036,
+      "confirmation_ratio": 0.6561634871898122
+    },
+    {
+      "address": "gonka1m08n5646hjpavvmjfarad9kr9pxufe7sfy3v7e",
+      "base_weight": 7399,
+      "confirmation_weight": 6875,
+      "confirmation_ratio": 0.9291796188674145
+    },
+    {
+      "address": "gonka1m50khzaxc3pnhqpjgn8ptlv5ws5uhexnck5qht",
+      "base_weight": 155,
+      "confirmation_weight": 155,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1m7emdk4ez3dm6xmps9v28y8prreq7le58cppmk",
+      "base_weight": 5045,
+      "confirmation_weight": 4928,
+      "confirmation_ratio": 0.976808721506442
+    },
+    {
+      "address": "gonka1nccp3l8d8n36akvaper2ngzpe8a843key0n985",
+      "base_weight": 573,
+      "confirmation_weight": 314,
+      "confirmation_ratio": 0.5479930191972077
+    },
+    {
+      "address": "gonka1nge0x24twxwvran6rh4qe56ckxk3ecmkrjhjf2",
+      "base_weight": 1600,
+      "confirmation_weight": 1469,
+      "confirmation_ratio": 0.918125
+    },
+    {
+      "address": "gonka1nkedq5vefl0xlxf66cgpx5l6eldtjtr3e2q5sp",
+      "base_weight": 16368,
+      "confirmation_weight": 15026,
+      "confirmation_ratio": 0.918010752688172
+    },
+    {
+      "address": "gonka1ntsw9ufhpvzan82lhe496zhdqvfy9rptm6rr5s",
+      "base_weight": 4385,
+      "confirmation_weight": 4385,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1q4mexpvre73dwjaz93xuwwxgh5526pe2ps2eec",
+      "base_weight": 2155,
+      "confirmation_weight": 2155,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1rd09mzfck3m3nfz3mhmlt6ker6ru2dg2ryhwkx",
+      "base_weight": 1803,
+      "confirmation_weight": 1031,
+      "confirmation_ratio": 0.5718247365501942
+    },
+    {
+      "address": "gonka1rlf0ggajudsvxuvgkukpmg2xwd06htv4vu2ktx",
+      "base_weight": 328,
+      "confirmation_weight": 328,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1rvjfqzm8spt5nfq84jvfdr8we8pgkv8ent08s5",
+      "base_weight": 1682,
+      "confirmation_weight": 1545,
+      "confirmation_ratio": 0.9185493460166468
+    },
+    {
+      "address": "gonka1shc0ywxd993zz3w3h5xdp5uhgu9rv27ws7mmqx",
+      "base_weight": 5228,
+      "confirmation_weight": 2418,
+      "confirmation_ratio": 0.46250956388676356
+    },
+    {
+      "address": "gonka1smjq2hmma0c42rvf4epkp6tgfpy5z9cqzp3kqd",
+      "base_weight": 199,
+      "confirmation_weight": 111,
+      "confirmation_ratio": 0.5577889447236181
+    },
+    {
+      "address": "gonka1t8r67ncy50g23sz5xlal9hahnq72ej25jd0nrt",
+      "base_weight": 637,
+      "confirmation_weight": 637,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1tvjdvlf3jmc48ckycguvdvlepgj7jgx9q5m2aw",
+      "base_weight": 391,
+      "confirmation_weight": 391,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1uwf8ce2knja6az8x6l2fawxh0yx0pz68n7pk7c",
+      "base_weight": 8138,
+      "confirmation_weight": 2372,
+      "confirmation_ratio": 0.2914721061685918
+    },
+    {
+      "address": "gonka1ux86q8cgnpvkal497xag8p04ds2u2v23qxawv6",
+      "base_weight": 34707,
+      "confirmation_weight": 34647,
+      "confirmation_ratio": 0.9982712421125421
+    },
+    {
+      "address": "gonka1v425qs8gxupjcw3lqx5fsldtve88vd9gaa7r60",
+      "base_weight": 8113,
+      "confirmation_weight": 6923,
+      "confirmation_ratio": 0.8533218291630716
+    },
+    {
+      "address": "gonka1vkafyzr5yz5aht6gzapw6lc52h5wwmnrjwvqlz",
+      "base_weight": 7916,
+      "confirmation_weight": 7874,
+      "confirmation_ratio": 0.9946942900454775
+    },
+    {
+      "address": "gonka1vlcd8tr2nh5x6h4wl9vacpzucpp9a2p9rv8c57",
+      "base_weight": 616,
+      "confirmation_weight": 526,
+      "confirmation_ratio": 0.8538961038961039
+    },
+    {
+      "address": "gonka1vy396smh98ak3ts4zlthjnsv2ypr845mrfz7x5",
+      "base_weight": 21925,
+      "confirmation_weight": 21850,
+      "confirmation_ratio": 0.9965792474344356
+    },
+    {
+      "address": "gonka1y2a9p56kv044327uycmqdexl7zs82fs5ryv5le",
+      "base_weight": 573,
+      "confirmation_weight": 381,
+      "confirmation_ratio": 0.6649214659685864
+    },
+    {
+      "address": "gonka1yd8s6z8enw080kj2wgynuwdxzx40gttchqe4za",
+      "base_weight": 4266,
+      "confirmation_weight": 3708,
+      "confirmation_ratio": 0.869198312236287
+    },
+    {
+      "address": "gonka1ym3np7guxart483yfdxnlztuazx22cjt0e4a2p",
+      "base_weight": 28531,
+      "confirmation_weight": 26544,
+      "confirmation_ratio": 0.9303564543829519
+    },
+    {
+      "address": "gonka1yq4vwn7fc9x7lykjhc0x3e7r2atee32czy34mt",
+      "base_weight": 769,
+      "confirmation_weight": 769,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1yquunstmnn35tuc6wsrlv020ul2rnuyldqkt37",
+      "base_weight": 27639,
+      "confirmation_weight": 27639,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10000627dkz6nvmf09ctqy073v0fls696uznwgg",
+      "base_weight": 4590,
+      "confirmation_weight": 4590,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka100009u7hegukxy5ne3w6ycfleaj7uuvh2juxqd",
+      "base_weight": 88,
+      "confirmation_weight": 88,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10006x5p5z8zukfye552fd58qqj2qth69kv5kmn",
+      "base_weight": 4650,
+      "confirmation_weight": 4650,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka100070ewvrcraax995yd78cm0nraryzp4hal3hk",
+      "base_weight": 69,
+      "confirmation_weight": 69,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10008pmwrke48xh42dhe0ul0mm0mhhvz6ta9srs",
+      "base_weight": 4632,
+      "confirmation_weight": 4632,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1000rv0ddp9yk6djr4y29mt0gu3m4p8mg4kmjcv",
+      "base_weight": 69,
+      "confirmation_weight": 69,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1000sng4u5jm7jdjnwxvq6uwmw067mvcurd9205",
+      "base_weight": 4575,
+      "confirmation_weight": 4575,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1000xjetteyu7gy726vnhdxq69y3meq04gvnk4d",
+      "base_weight": 97,
+      "confirmation_weight": 97,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1000zfcrzdjwwucvs9k2wuy4j5ecj69q5f4v57h",
+      "base_weight": 4736,
+      "confirmation_weight": 4736,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka104z9al2taf6gspj2qlsqtjwpxt7ypmpn5z0nxa",
+      "base_weight": 479,
+      "confirmation_weight": 479,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka105ce4495mj0mwkxqeasgdzqfq5jjrfq32eza5l",
+      "base_weight": 217,
+      "confirmation_weight": 187,
+      "confirmation_ratio": 0.8617511520737328
+    },
+    {
+      "address": "gonka106wrpdwkuudnxdm0lwzw2zharr8tfx7ug07p9f",
+      "base_weight": 3853,
+      "confirmation_weight": 3853,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10ejjacwvwma37rn8wrf3je7gt8u7lulu7vh8ly",
+      "base_weight": 3954,
+      "confirmation_weight": 3802,
+      "confirmation_ratio": 0.9615579160343956
+    },
+    {
+      "address": "gonka10fvaz7sgva6563fkcp9wxlk5hz7gj8fmu0w699",
+      "base_weight": 3415,
+      "confirmation_weight": 3415,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10gj5lnsxalcwzeve04k2pdzhx2nrlqp4hkrevd",
+      "base_weight": 3755,
+      "confirmation_weight": 3755,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10p49jx70haq9uhjy94y80zkfv3xk5pafk5wc5q",
+      "base_weight": 5657,
+      "confirmation_weight": 5657,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10qpuqx5xcp4l4yjfh49gdcedgjsh3eazjm470v",
+      "base_weight": 3707,
+      "confirmation_weight": 3707,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10rvvl89yply8d5rks5k0674fadat45e3gvtau5",
+      "base_weight": 4020,
+      "confirmation_weight": 4020,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10ujznhjy9m2chl05dvjhvf525202yz8hwkzsqu",
+      "base_weight": 3296,
+      "confirmation_weight": 3296,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10vljxvwy6n9hh263chkt0hj0kg7t0qmdwfrurs",
+      "base_weight": 3422,
+      "confirmation_weight": 3422,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka10xrtfzs46mmjs8dy48auh2xfxq07dxs0mhdcmp",
+      "base_weight": 3111,
+      "confirmation_weight": 3111,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka122yzg0agje5a4nq8spx2fwe2cye79x7hz3shgl",
+      "base_weight": 3642,
+      "confirmation_weight": 3642,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka124hmlh3500ysl26n25nlfsgnj0hxuvy9cwcrql",
+      "base_weight": 7511,
+      "confirmation_weight": 5449,
+      "confirmation_ratio": 0.7254693116762082
+    },
+    {
+      "address": "gonka12634qjw29fmhf3yw7rlcgf8mldl56r2ufqk8rc",
+      "base_weight": 3008,
+      "confirmation_weight": 3008,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka129wh6ap5m5v0skcxvdcgn5nrfa8d0v5jwfz83p",
+      "base_weight": 3210,
+      "confirmation_weight": 3210,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka12chgl62wfzvkvjwj7mz568ct7xyzdaa0ld4d8c",
+      "base_weight": 3543,
+      "confirmation_weight": 3543,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka12favtgswt6sw2wx8ywf6fz5jz6dl09ga3s2tpu",
+      "base_weight": 515,
+      "confirmation_weight": 457,
+      "confirmation_ratio": 0.887378640776699
+    },
+    {
+      "address": "gonka12mqkaycdsc7qr37ey5rqw6vhjvkk7waxdc7rjh",
+      "base_weight": 2066,
+      "confirmation_weight": 1888,
+      "confirmation_ratio": 0.9138431752178122
+    },
+    {
+      "address": "gonka12u5pjkvehkhzky5s0yn3j0teseqa2wk3m26aq5",
+      "base_weight": 431,
+      "confirmation_weight": 431,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka12uttst9yzdrfjqhjanvnlydq0dms2ktaljqaq8",
+      "base_weight": 208,
+      "confirmation_weight": 208,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka137kvnsjwkz6aqdlsfz5nkuh04wamt7gydgm570",
+      "base_weight": 531,
+      "confirmation_weight": 506,
+      "confirmation_ratio": 0.9529190207156308
+    },
+    {
+      "address": "gonka13crxlqch46e2jdm6uq03g8wsxndqkpdgay6j3u",
+      "base_weight": 3113,
+      "confirmation_weight": 3091,
+      "confirmation_ratio": 0.9929328621908127
+    },
+    {
+      "address": "gonka13fpvt243g8sh87ere5avz74qx5qj7vzesr0p4j",
+      "base_weight": 3135,
+      "confirmation_weight": 3135,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka13pacjyw9quwfvzllp2h7u27h6f5khqlftw3jmk",
+      "base_weight": 7442,
+      "confirmation_weight": 3765,
+      "confirmation_ratio": 0.5059123891427035
+    },
+    {
+      "address": "gonka13qk3jur62xvma480z767lc0ks8c8esc28nxmvt",
+      "base_weight": 3557,
+      "confirmation_weight": 3557,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka13uuqfsenjazwu6am5fctzscar364s240zek5st",
+      "base_weight": 3668,
+      "confirmation_weight": 3668,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka13vpvregum5amwn0s0qyfac0cdngxc2cq3cp67n",
+      "base_weight": 3668,
+      "confirmation_weight": 3668,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka13ykzwj2f5zzngs7jl7ywczgestspevqh2vagsj",
+      "base_weight": 3192,
+      "confirmation_weight": 3192,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka144yh00dcckkpfwr5mv9yz2cpa68c8sw0h3c6cy",
+      "base_weight": 3240,
+      "confirmation_weight": 3240,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka148eld5kxu6k867pz6yxmwps0kpy7rdxg2x2xau",
+      "base_weight": 3571,
+      "confirmation_weight": 3571,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka14dkhe6rhy2nq6snmkp2ssnaesumsuwctlmrzcn",
+      "base_weight": 37,
+      "confirmation_weight": 37,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka14hruf6ljltha9yklfgpd0s8jleyc3wdraatfre",
+      "base_weight": 3511,
+      "confirmation_weight": 3511,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka14jxtac6gra9cc97q7gw6el2l7f2v2d32f8973x",
+      "base_weight": 3136,
+      "confirmation_weight": 3136,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka14m8tpzysrtjyew3s42mxq9u6gxz3pfacafq28k",
+      "base_weight": 3081,
+      "confirmation_weight": 3081,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka14ntugumwzhdlkc66qlzczdmfa02fcm4pcldtwz",
+      "base_weight": 3542,
+      "confirmation_weight": 3542,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka14nurupejmd8vgu806jx4qpf6jfs55mrlc6umem",
+      "base_weight": 41274,
+      "confirmation_weight": 38042,
+      "confirmation_ratio": 0.9216940446770364
+    },
+    {
+      "address": "gonka14q3s4vmmlukl936q7e4asuwjnakv7u59hsvuwm",
+      "base_weight": 3888,
+      "confirmation_weight": 3888,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka14r6ypa2jngcd8pwt22f2nwdhlt2s3cxr4k9xne",
+      "base_weight": 3744,
+      "confirmation_weight": 3744,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka14tqh62mangwzrma2lgg2dm375rcjzn2ydy8ttm",
+      "base_weight": 37018,
+      "confirmation_weight": 33912,
+      "confirmation_ratio": 0.916094872764601
+    },
+    {
+      "address": "gonka14yprk25twtverkpcsdgnrg5raeuycmkl5dwa34",
+      "base_weight": 27278,
+      "confirmation_weight": 27278,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka14zzmvt5esggym639wk0v8s3gdgdmnjzrh6p7rv",
+      "base_weight": 3198,
+      "confirmation_weight": 3198,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka150qqxu2zf0lzc3nngal79h0n5ls6lhszzraytv",
+      "base_weight": 2741,
+      "confirmation_weight": 2741,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka159kqhlp3psj4r7r9646lhjpfz5apwmyen6y7m2",
+      "base_weight": 637,
+      "confirmation_weight": 637,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka15e2swr409v3c4ydpq9ahsn3zuqxyj47axn3lf0",
+      "base_weight": 6781,
+      "confirmation_weight": 6043,
+      "confirmation_ratio": 0.8911664946173131
+    },
+    {
+      "address": "gonka15g9vxflt3q92w07kcw099zjtc3lft9vwtr254x",
+      "base_weight": 3758,
+      "confirmation_weight": 3758,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka15hc8eqp4axp7lztjuk0y5z0af6drw5k0eltrue",
+      "base_weight": 433,
+      "confirmation_weight": 433,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka15kf06ehfplnqtvgnndyfym9w9f63686cvw3nqj",
+      "base_weight": 3099,
+      "confirmation_weight": 3099,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka15lxz9w7m77dr04dxv7smxmc4xl2vr4klu2gclf",
+      "base_weight": 3759,
+      "confirmation_weight": 3759,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka15x0egllrr3wlucagztrpf7u8365zdjjy3qh8aa",
+      "base_weight": 4088,
+      "confirmation_weight": 4088,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka15xr92pc7v0jvq5aqwqt43hpvvpvs3q5229lrmh",
+      "base_weight": 210,
+      "confirmation_weight": 210,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka15z2fxrrxx7cwk4j7vp98rat7ajfpjxrqevyp0s",
+      "base_weight": 3665,
+      "confirmation_weight": 3665,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1662dun8ufuvjfa652th9farq6devh57p0v4r3y",
+      "base_weight": 169,
+      "confirmation_weight": 169,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka168yvlgt9jg86frg2z90cc8w4pz9hnd7f8lshux",
+      "base_weight": 4433,
+      "confirmation_weight": 4189,
+      "confirmation_ratio": 0.9449582675389127
+    },
+    {
+      "address": "gonka16d7eeauutuukquwqlj4kgunm67wm6nph9n4zxx",
+      "base_weight": 2766,
+      "confirmation_weight": 1894,
+      "confirmation_ratio": 0.6847433116413594
+    },
+    {
+      "address": "gonka16dhzkyjqvqt2f6h9s9f0fx0dpqaukq5hu47uul",
+      "base_weight": 6295,
+      "confirmation_weight": 2710,
+      "confirmation_ratio": 0.43050039714058774
+    },
+    {
+      "address": "gonka16jw23vytrm9cw93s2aea6s4g6f2zkrg6dch6wm",
+      "base_weight": 3619,
+      "confirmation_weight": 3619,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka16lksjaqq2gqpeexvqg4xgux6hdtms3wnk4jjle",
+      "base_weight": 70,
+      "confirmation_weight": 70,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka16n8lkh7qtyme055xjshfmlrvts8s5ujx396s0d",
+      "base_weight": 730,
+      "confirmation_weight": 730,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka16sfwtnse80aleg7sgmumnu3qxhtf93mf86479a",
+      "base_weight": 3279,
+      "confirmation_weight": 3279,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka16spupg33ck73rk4d82h8fusxkh823r62dshg0p",
+      "base_weight": 65,
+      "confirmation_weight": 65,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1756ph2flj5y6kw5xqktfgwj3s2ct54ddz0jj0e",
+      "base_weight": 825,
+      "confirmation_weight": 825,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka17wmjdfda8tfkfujp24usqzsxv32vrycnhvj3cl",
+      "base_weight": 3127,
+      "confirmation_weight": 3127,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka182wjthlm5zdkwpcc3x5cfy83sel392ljwufsz7",
+      "base_weight": 3533,
+      "confirmation_weight": 3533,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka185kgdje9wjucxtkdu0nqhpqlwxutc5kc7nss8u",
+      "base_weight": 5613,
+      "confirmation_weight": 5613,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka185qz338ahgj324udxakau55tk9frygxrs8zduz",
+      "base_weight": 3977,
+      "confirmation_weight": 3977,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka18ee58ff309k3fv2dn9f8zfa9q94huk4ue9y7t4",
+      "base_weight": 16828,
+      "confirmation_weight": 13529,
+      "confirmation_ratio": 0.8039576895650107
+    },
+    {
+      "address": "gonka18gm3udhlraw29z4and3yde959fmu3rs9sqm3t6",
+      "base_weight": 302,
+      "confirmation_weight": 226,
+      "confirmation_ratio": 0.7483443708609272
+    },
+    {
+      "address": "gonka18qd8fhk9uj0zk5xlgnsfkpj78ed65sptf0jkwr",
+      "base_weight": 40588,
+      "confirmation_weight": 37017,
+      "confirmation_ratio": 0.9120183305410466
+    },
+    {
+      "address": "gonka192gv4k5kh88g5s9xll8k7w065lz0rjwh7zj55v",
+      "base_weight": 3117,
+      "confirmation_weight": 3098,
+      "confirmation_ratio": 0.9939043952518447
+    },
+    {
+      "address": "gonka199lgrq8l9xcqqnr0agajzl78c4dpfvwnsc4elm",
+      "base_weight": 5645,
+      "confirmation_weight": 856,
+      "confirmation_ratio": 0.15163861824623562
+    },
+    {
+      "address": "gonka19f8zl7a979j0z90r5k0pajhua2y6ajtykxe8dk",
+      "base_weight": 17348,
+      "confirmation_weight": 17266,
+      "confirmation_ratio": 0.9952732303435554
+    },
+    {
+      "address": "gonka19ghzvgfr065s3fr5awuvs3nhy9fq4n7wrr9kel",
+      "base_weight": 621,
+      "confirmation_weight": 173,
+      "confirmation_ratio": 0.2785829307568438
+    },
+    {
+      "address": "gonka19h06zf4dmh2qgcdj90cthnw85vpz59cusa72yj",
+      "base_weight": 3250,
+      "confirmation_weight": 3250,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka19kd8xatmw86wyz6v5qmc9kqwfnk62cydql7da5",
+      "base_weight": 208,
+      "confirmation_weight": 208,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka19sf4axsacdphm598alpxt7t2qpacxttdmj5e06",
+      "base_weight": 27247,
+      "confirmation_weight": 27247,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka19w5vy2z5gz9f4jr76f8uz09023wz2snycaty05",
+      "base_weight": 3722,
+      "confirmation_weight": 3722,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1a2k2pz759kj543yzxse4hvvsyjkaw0f42mkpl2",
+      "base_weight": 3284,
+      "confirmation_weight": 3284,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1a3pkge3g33v3zdkq7qmycpjwpulms6ejt8z00f",
+      "base_weight": 194,
+      "confirmation_weight": 188,
+      "confirmation_ratio": 0.9690721649484536
+    },
+    {
+      "address": "gonka1a3qq9jmmhr9xyn8p56v5hzfeuxp9r68suv6uhy",
+      "base_weight": 1837,
+      "confirmation_weight": 1374,
+      "confirmation_ratio": 0.7479586281981492
+    },
+    {
+      "address": "gonka1a90lj3ks0fg7mxrvqy7dx4g09g72hrlndpmwsj",
+      "base_weight": 3673,
+      "confirmation_weight": 3535,
+      "confirmation_ratio": 0.9624285325347127
+    },
+    {
+      "address": "gonka1ach2c5kms3ds2728a7dlqwsgddftxljsefxd3u",
+      "base_weight": 3671,
+      "confirmation_weight": 3671,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1af4yltv435t3f2mx0qkw2mafdrkmqng05g7l8a",
+      "base_weight": 3708,
+      "confirmation_weight": 3708,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ag5r7em9qp7dn8nf6jecudhu38amu3nwtqv3cg",
+      "base_weight": 21896,
+      "confirmation_weight": 15089,
+      "confirmation_ratio": 0.6891213006941908
+    },
+    {
+      "address": "gonka1amlmhjym02shahjv8ldmupg4cx0qc66q6f85rj",
+      "base_weight": 1715,
+      "confirmation_weight": 1636,
+      "confirmation_ratio": 0.953935860058309
+    },
+    {
+      "address": "gonka1apdtylf7dfskdy545zv2pxvrfja286vrl7cqh8",
+      "base_weight": 3873,
+      "confirmation_weight": 3822,
+      "confirmation_ratio": 0.9868319132455461
+    },
+    {
+      "address": "gonka1auert95hm33pzvzau2pe2ft62krx7d39ypknxm",
+      "base_weight": 2958,
+      "confirmation_weight": 2958,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1c8utgl2469d7mjlhhd4afhj3ycm6rq60y7v8dl",
+      "base_weight": 3419,
+      "confirmation_weight": 3419,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1caju8tg6yg3wkvryhks57jwd8des6ssypfrhhj",
+      "base_weight": 7520,
+      "confirmation_weight": 7079,
+      "confirmation_ratio": 0.9413563829787234
+    },
+    {
+      "address": "gonka1clpf7wtd8p333p20z3caasxxyru6gdqwhzuun9",
+      "base_weight": 851,
+      "confirmation_weight": 835,
+      "confirmation_ratio": 0.981198589894242
+    },
+    {
+      "address": "gonka1cnnxxev6yaauzarywk6n6vcs0ej0jygwvff9xz",
+      "base_weight": 3410,
+      "confirmation_weight": 3410,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1cw859nqcd9mg3y3alraluswu55xz9j36evsxd3",
+      "base_weight": 7579,
+      "confirmation_weight": 4347,
+      "confirmation_ratio": 0.5735585169547434
+    },
+    {
+      "address": "gonka1cx4dkft2kzdzfjcuale2lw5cqaptdzgahwrj90",
+      "base_weight": 1123,
+      "confirmation_weight": 1123,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1cx5jhxlg8mwjgl8v50h8ypcyxrz4qyh4ef20g4",
+      "base_weight": 3515,
+      "confirmation_weight": 3515,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1cze6ecxhaqxmls39l0kwxad50x2skqmk3hswlf",
+      "base_weight": 3724,
+      "confirmation_weight": 3724,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1czjrfgs9xfuax25j8nsjrdklzn6repcn25zjxd",
+      "base_weight": 3576,
+      "confirmation_weight": 3576,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1d3vxnhh9tm8lahmnehhwcuqy7lc72rudn5hfpg",
+      "base_weight": 3040,
+      "confirmation_weight": 3040,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1d5v93rmxuramndpmcsxvum6e5snznkw90nedha",
+      "base_weight": 4797,
+      "confirmation_weight": 4797,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1d7p03cu2y2yt3vytq9wlfm6tlz0lfhlgv9h82p",
+      "base_weight": 980,
+      "confirmation_weight": 980,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ddswmmmn38esxegjf6qw36mt4aqyw6etvysy5x",
+      "base_weight": 125,
+      "confirmation_weight": 125,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1dgkjlfqrm56tr6evkydg2qkkldzancnm097hj4",
+      "base_weight": 353,
+      "confirmation_weight": 263,
+      "confirmation_ratio": 0.7450424929178471
+    },
+    {
+      "address": "gonka1dkl4mah5erqggvhqkpc8j3qs5tyuetgdy552cp",
+      "base_weight": 513,
+      "confirmation_weight": 408,
+      "confirmation_ratio": 0.7953216374269005
+    },
+    {
+      "address": "gonka1dmjrdj39n950jzcxqw6zqa7vhtg945gqu5tfhm",
+      "base_weight": 3584,
+      "confirmation_weight": 3464,
+      "confirmation_ratio": 0.9665178571428571
+    },
+    {
+      "address": "gonka1dn2gwpylkpjmxhgpyp6vfwqp5awydtguck5wc5",
+      "base_weight": 3669,
+      "confirmation_weight": 3558,
+      "confirmation_ratio": 0.9697465249386754
+    },
+    {
+      "address": "gonka1dqgcdz94x42ukcfmy6crj55a0j2qucsaecx0j5",
+      "base_weight": 3550,
+      "confirmation_weight": 3550,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1dr9jslmgk9pp3kt0twe98g3hm5cnn2z3ehpaz2",
+      "base_weight": 3809,
+      "confirmation_weight": 3809,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1du3ra0wra9l7d8uqctdrdzneufpw54k3rngjme",
+      "base_weight": 2950,
+      "confirmation_weight": 2950,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1e2rnawlpqumhjgmkqwjkyeyhfnsgaxqdelmwqc",
+      "base_weight": 2749,
+      "confirmation_weight": 2749,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1e4qcqggpllj4ulsd97ha9agm2e05sd48d4lmyh",
+      "base_weight": 3149,
+      "confirmation_weight": 3149,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1e6q0zgndr833egu2050lqqdg7tg8av62duv6em",
+      "base_weight": 3913,
+      "confirmation_weight": 3834,
+      "confirmation_ratio": 0.979810886787631
+    },
+    {
+      "address": "gonka1e9muhlte58rwqrr3493qxcwcj8mqrg5azxa6v4",
+      "base_weight": 3717,
+      "confirmation_weight": 3717,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1e9vdm8ny7saz4n7yx7hng8hvdj0nu85v4edgnr",
+      "base_weight": 3552,
+      "confirmation_weight": 3552,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1enwgqdpwrthzwzl79xgcf936rt8n4zulnnn89p",
+      "base_weight": 1702,
+      "confirmation_weight": 1675,
+      "confirmation_ratio": 0.9841363102232668
+    },
+    {
+      "address": "gonka1erjgpt52lp7atyq5c5u5tpprtqjr4pt6zd2pny",
+      "base_weight": 3333,
+      "confirmation_weight": 3285,
+      "confirmation_ratio": 0.9855985598559855
+    },
+    {
+      "address": "gonka1evsnmudxqr9lxchjj5gsxq39qk4p3tr0y9uxu7",
+      "base_weight": 3477,
+      "confirmation_weight": 3477,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ezpg20aga2mv3avkda2zqh5nh8jys9pg0q2cnq",
+      "base_weight": 3590,
+      "confirmation_weight": 3590,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1f3qe6rwl8a8lga0atrdq7uqfu9dewl0vtg9rnv",
+      "base_weight": 338,
+      "confirmation_weight": 187,
+      "confirmation_ratio": 0.5532544378698225
+    },
+    {
+      "address": "gonka1f4mcr5pzn9rtdyzdv9dfg4x47vrqxk0f2ujqs7",
+      "base_weight": 2220,
+      "confirmation_weight": 1674,
+      "confirmation_ratio": 0.754054054054054
+    },
+    {
+      "address": "gonka1f5fhrywmd5p0jcd5atk4rm2tjxpdn772lw833k",
+      "base_weight": 23413,
+      "confirmation_weight": 23413,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1fc9tzt83dgrqswlgay4668cuqjrk7zsqks2vm2",
+      "base_weight": 4545,
+      "confirmation_weight": 4545,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ffjt0acf87chys5w93wsrdj2s94rrmcq8mt48l",
+      "base_weight": 7307,
+      "confirmation_weight": 7307,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1fnmyrkw6qta9uqn4q666c4d8k2vj3ves68rt38",
+      "base_weight": 508,
+      "confirmation_weight": 508,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1fp444xd5027mzhx0tnlxkx6euczhp9glt5f09a",
+      "base_weight": 3611,
+      "confirmation_weight": 3611,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1frfr2z4lclq0wjqsrstnhm48rmvkmd0tfsssvk",
+      "base_weight": 2987,
+      "confirmation_weight": 2987,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1fujc399fxp9pjrjvd0ymjjk3rzsgl4raq20pg6",
+      "base_weight": 3211,
+      "confirmation_weight": 3208,
+      "confirmation_ratio": 0.9990657116163189
+    },
+    {
+      "address": "gonka1fvw4sad9uqe75tg3q9gaj8rhav7dc454wr2gxe",
+      "base_weight": 4012,
+      "confirmation_weight": 4012,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1fxdt48vp78uxa7apuuamv4clwafxagnjg9eulc",
+      "base_weight": 5274,
+      "confirmation_weight": 5274,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1g5t786e2hnry8c4d6fd4rh5t3vsfdnevejtsvy",
+      "base_weight": 3302,
+      "confirmation_weight": 3302,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1g6x8ffcysdfju6anvt7we6u2e80fl7pgzjmk99",
+      "base_weight": 3105,
+      "confirmation_weight": 3105,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1g884r7q58wptvlcpuk09gvw9j5uhwadr4qjexs",
+      "base_weight": 15434,
+      "confirmation_weight": 15434,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1gdrrsudtxaldp2jrtn2v6qzpd8zr2u544pz3u5",
+      "base_weight": 3221,
+      "confirmation_weight": 3221,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1gg2jwjfjf22gda82gm947mjs8z0gpg9tk2eh3m",
+      "base_weight": 3743,
+      "confirmation_weight": 3743,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1gsarmv9gsc7g9fv9nsqtk6t0d7erxpurf5mvvl",
+      "base_weight": 6205,
+      "confirmation_weight": 6205,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1gwakaz7dzpay0e4at7jmj0mrnqwjex6kza4dlf",
+      "base_weight": 3760,
+      "confirmation_weight": 3760,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1gz6d9j834xvhvyt7c67ux6egugns7dlc5dzqds",
+      "base_weight": 2788,
+      "confirmation_weight": 2788,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1h2qxkeglzstqhdmuewyuwdkae0rk3l8wqxwrl5",
+      "base_weight": 3218,
+      "confirmation_weight": 2956,
+      "confirmation_ratio": 0.9185829707893102
+    },
+    {
+      "address": "gonka1h3s37p0l23mg6ak9h9nmayh6r9f2vm6umj3qet",
+      "base_weight": 6530,
+      "confirmation_weight": 3334,
+      "confirmation_ratio": 0.5105666156202144
+    },
+    {
+      "address": "gonka1h4ajcmsuzuwxx8h9h3vwcn4gr74ld99cxkfux7",
+      "base_weight": 3295,
+      "confirmation_weight": 3200,
+      "confirmation_ratio": 0.9711684370257967
+    },
+    {
+      "address": "gonka1h60zhqxm8c40aupf2fwjd8uxlzsle9n55jmzn2",
+      "base_weight": 3091,
+      "confirmation_weight": 3091,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1h6829d8eykrqgev9jr630htpze3j220er9f2ag",
+      "base_weight": 3563,
+      "confirmation_weight": 3563,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1h9axtmze6nqeeh9azggrk0k2qcx8lz2shd67jg",
+      "base_weight": 3671,
+      "confirmation_weight": 3671,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1hfum2nzy80k3uq86nla97a4w423u0zh26axfxt",
+      "base_weight": 1132,
+      "confirmation_weight": 1132,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1hhx6pvs6n4ehgv4wzz7h9f68t8hm96t9fq0ydd",
+      "base_weight": 6407,
+      "confirmation_weight": 3206,
+      "confirmation_ratio": 0.5003901982206961
+    },
+    {
+      "address": "gonka1hqwgkck88d5wnpea0y9dn0gxmyg4rwjgcnvacf",
+      "base_weight": 3718,
+      "confirmation_weight": 3511,
+      "confirmation_ratio": 0.9443249058633674
+    },
+    {
+      "address": "gonka1hvat7x6qspwh5vw2pynwcdh57kc6xjl8g67ljx",
+      "base_weight": 3635,
+      "confirmation_weight": 3635,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1hy4zasaf3knphe923exxm3vl6vyr8m5k8y8ucs",
+      "base_weight": 3497,
+      "confirmation_weight": 3353,
+      "confirmation_ratio": 0.9588218472976837
+    },
+    {
+      "address": "gonka1j2g3g844qspgnjjrtmcrt55ssg4h6akdt4f66a",
+      "base_weight": 3752,
+      "confirmation_weight": 3752,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1j2m047a6sujxeznp7rkvq5t64k3hu203cruufs",
+      "base_weight": 306,
+      "confirmation_weight": 242,
+      "confirmation_ratio": 0.7908496732026143
+    },
+    {
+      "address": "gonka1j3xajqgg0mu9lvfu320mknu736nl0ltmeeqje7",
+      "base_weight": 3641,
+      "confirmation_weight": 3641,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1j4gwddnpf9h6n6899znss7tprqzxpwpedk7ayf",
+      "base_weight": 38090,
+      "confirmation_weight": 38090,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1j4zdyxve2f9fkj8d2nx2cvg09wv67cy7xucm0h",
+      "base_weight": 3037,
+      "confirmation_weight": 3037,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1j6ddjngvwy3x0yze36nks8dvlqdep9fxaj67tv",
+      "base_weight": 475,
+      "confirmation_weight": 467,
+      "confirmation_ratio": 0.9831578947368421
+    },
+    {
+      "address": "gonka1j9rxapzwm06quxcul5686e7f39g6swhfhwxtwa",
+      "base_weight": 3202,
+      "confirmation_weight": 3202,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1jmynyvawnx9jlwd6he7q8hdltpy2dv2tz74daz",
+      "base_weight": 3321,
+      "confirmation_weight": 3321,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1jpr8eqt329k8en46lldxr8hlkmqeaugnhl5yf6",
+      "base_weight": 3011,
+      "confirmation_weight": 3011,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1jrwj2hqjwy5ulgkpdsdv6gwch7x4alnj88wmm5",
+      "base_weight": 3802,
+      "confirmation_weight": 3709,
+      "confirmation_ratio": 0.9755391899000526
+    },
+    {
+      "address": "gonka1jve3qdmmea6kgcl4y5r3hhll3lm0zuz7kutqft",
+      "base_weight": 3094,
+      "confirmation_weight": 3058,
+      "confirmation_ratio": 0.9883645765998708
+    },
+    {
+      "address": "gonka1jvp4r2dx3t0d736fmxy5ncgwp0w3kdy063m5ps",
+      "base_weight": 3773,
+      "confirmation_weight": 3685,
+      "confirmation_ratio": 0.9766763848396501
+    },
+    {
+      "address": "gonka1jyqp04yrjn8vdwqwkuwfd8nqal4d4vr3lpdyuk",
+      "base_weight": 885,
+      "confirmation_weight": 885,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1kch7y24sjux5s7qd9l9j02qzusk33xeqwyz0kc",
+      "base_weight": 3863,
+      "confirmation_weight": 3863,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1kfsa9q7upj8wnqrkaud755y7w2vwug3pjp832h",
+      "base_weight": 3736,
+      "confirmation_weight": 3736,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ksz9raj0yvg7wxdfhuj5474lmjpkzkphu0jw27",
+      "base_weight": 469,
+      "confirmation_weight": 469,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ktd5rha9hghm4hzt2eyc8v2p6g66a0zmry07qh",
+      "base_weight": 3519,
+      "confirmation_weight": 3519,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1kx9mca3xm8u8ypzfuhmxey66u0ufxhs7nm6wc5",
+      "base_weight": 404,
+      "confirmation_weight": 404,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ky9mpdps70l9fe59dg7a7ctnaunkuuc8uet8q2",
+      "base_weight": 3357,
+      "confirmation_weight": 3357,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1kzhcxdkfdkdyzvl3sdp34yrwkfngdhjwrmua03",
+      "base_weight": 3276,
+      "confirmation_weight": 3276,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1l059p34y0lcsuudgs8ln83nt6htjnmjcccqn7v",
+      "base_weight": 3716,
+      "confirmation_weight": 3716,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1l42zhzv3hy6d3y88aq37mdgux4u9crd968v9s4",
+      "base_weight": 3266,
+      "confirmation_weight": 3266,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1l44nacmpmt83kavvevmhlh8elspjtjn6wvwzm0",
+      "base_weight": 543,
+      "confirmation_weight": 543,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1l4vfzkwd555pvxqzr3ksphgwgv8xsh89ytmjp0",
+      "base_weight": 59587,
+      "confirmation_weight": 31100,
+      "confirmation_ratio": 0.5219259234396765
+    },
+    {
+      "address": "gonka1l5v6g8xahf88pqnv3htq72c6kf792yvw3aqx39",
+      "base_weight": 3228,
+      "confirmation_weight": 3228,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1l5y7amaux93wgd60wn0446h97ezl3vjd6sy025",
+      "base_weight": 3450,
+      "confirmation_weight": 3450,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1lajfpxh74xse4xxease0trz5gwecze99875tjf",
+      "base_weight": 3134,
+      "confirmation_weight": 3134,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ln28jur0gvuwf8frx63lwwagysdf03e8ldayf3",
+      "base_weight": 25453,
+      "confirmation_weight": 22122,
+      "confirmation_ratio": 0.8691313401170785
+    },
+    {
+      "address": "gonka1lnus3x4dy0ze8naktrldft5edx4e36qc53yxjf",
+      "base_weight": 3755,
+      "confirmation_weight": 3755,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1lp3q5zammhv5a7fmn5u58clz5k7wr0205h6llk",
+      "base_weight": 3683,
+      "confirmation_weight": 3683,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1lqv96tny8a0344e6jfgxk500q5ct7zy9ekz49m",
+      "base_weight": 15461,
+      "confirmation_weight": 15461,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1lrls7q8nu8rhjgchctswfsjlnjh84vwycw3jgt",
+      "base_weight": 197716,
+      "confirmation_weight": 197716,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1lzngx5unw6qu7f97zkq6wkvmk5aze4quwn7rnt",
+      "base_weight": 2995,
+      "confirmation_weight": 2995,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1lzxwqhc5fqwltg57emk2lprd7qzmapp22mv0h7",
+      "base_weight": 3444,
+      "confirmation_weight": 3444,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1m0ftrwltdf7dntqhx9juwgadzyl2h4m3sm77zj",
+      "base_weight": 3611,
+      "confirmation_weight": 3410,
+      "confirmation_ratio": 0.9443367488230408
+    },
+    {
+      "address": "gonka1m2rsvln78rv2rt4m0ypvzmg6z9pm803nef55k9",
+      "base_weight": 3665,
+      "confirmation_weight": 3664,
+      "confirmation_ratio": 0.9997271487039563
+    },
+    {
+      "address": "gonka1m2s8r88lj40thm3zkd0fc92sqk6wswhx8a2xyh",
+      "base_weight": 3485,
+      "confirmation_weight": 3485,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1m3hfvjy92ewcvykqkk69j7kgkhffwxw0n8q0an",
+      "base_weight": 3594,
+      "confirmation_weight": 3594,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1m7df6745x0vr02pf2lr369vapfzddh3jxhawvq",
+      "base_weight": 154,
+      "confirmation_weight": 154,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1mev8s38pz9u55jkg46ql6lw8xlsnvf4ggcefd2",
+      "base_weight": 3856,
+      "confirmation_weight": 3854,
+      "confirmation_ratio": 0.9994813278008299
+    },
+    {
+      "address": "gonka1mhmedjwqt6gsx8urpwehyhud5klxxra2r6cgy5",
+      "base_weight": 3138,
+      "confirmation_weight": 3138,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1mjjaep4d3vt9myh96zrslx6cet5qr0xvd9zqg3",
+      "base_weight": 3353,
+      "confirmation_weight": 3353,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1mklzy8yt48wkk7qrgz485dn995zkvfmjy29nfz",
+      "base_weight": 3742,
+      "confirmation_weight": 3742,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1mqmvutyh7h87fgw6k246c4q5n0xjjfn3vmqupj",
+      "base_weight": 3659,
+      "confirmation_weight": 3659,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1mwwzgd5qztcjddg2pwej0xw8xywqr5l4san6ee",
+      "base_weight": 83652,
+      "confirmation_weight": 83652,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1mxa996t7rjsuj8l7g82qfwcgy5yed5ckf9lr5k",
+      "base_weight": 3835,
+      "confirmation_weight": 3772,
+      "confirmation_ratio": 0.9835723598435463
+    },
+    {
+      "address": "gonka1n0225yr8w7eqdsw3g4kz45vpnyajy69vv4z678",
+      "base_weight": 3263,
+      "confirmation_weight": 3263,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1n3xkj998f4q6lf62v7hw7r07jcwaer8xlmjrww",
+      "base_weight": 3289,
+      "confirmation_weight": 3277,
+      "confirmation_ratio": 0.9963514746123442
+    },
+    {
+      "address": "gonka1n5gsftqp7ez0tcvaxm5mpxjaw258hcp5zvr6tr",
+      "base_weight": 1884,
+      "confirmation_weight": 1884,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1n6uaty84yezgfcymndq75nmza8y8krt9j0czjm",
+      "base_weight": 3150,
+      "confirmation_weight": 3150,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1n80jruuunhn8q9scqkuqcvsq8dz3hv03zl6sjn",
+      "base_weight": 147,
+      "confirmation_weight": 147,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1nad4h437q7zl6nmwvuxzh9g73vkm5cdymxvuqp",
+      "base_weight": 3570,
+      "confirmation_weight": 3570,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ndga0ugvxa975ftycq908hrscpcnt6enzvrzt8",
+      "base_weight": 3807,
+      "confirmation_weight": 3770,
+      "confirmation_ratio": 0.990281061203047
+    },
+    {
+      "address": "gonka1ndlfjnp5d7eruyrhjvn6uape3jp630qld7l9yl",
+      "base_weight": 5179,
+      "confirmation_weight": 2092,
+      "confirmation_ratio": 0.40393898435991504
+    },
+    {
+      "address": "gonka1neug285zahkpplsfmgrhnkmjjwzalk3z88uekt",
+      "base_weight": 3646,
+      "confirmation_weight": 3646,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1nfammd4gwrde0jhn7w0tfu0228a5jfmst76t34",
+      "base_weight": 3697,
+      "confirmation_weight": 3697,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1njzjqpx6t4jwe9t0fu8vtzn5cj5xjlaussvctx",
+      "base_weight": 3174,
+      "confirmation_weight": 3174,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1nl4vtgr88sy088djkxsknau5fwnx8akh3ppl6d",
+      "base_weight": 3279,
+      "confirmation_weight": 3279,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1nluanlq02cg8qrwyqn2qm2zf0mmlyqdevtf66a",
+      "base_weight": 3803,
+      "confirmation_weight": 3803,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ntlp35e8cyylh5fjmlzt0qvkhyjszsuwngd6ka",
+      "base_weight": 3705,
+      "confirmation_weight": 3705,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1nuhz5kqnmxs3dfd884hdv39kdy2854lff8ma8c",
+      "base_weight": 3599,
+      "confirmation_weight": 3599,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1nv5twlr9sl69g650apxxe0h4vy7mw6y8cx9sha",
+      "base_weight": 3370,
+      "confirmation_weight": 3270,
+      "confirmation_ratio": 0.9703264094955489
+    },
+    {
+      "address": "gonka1nv7pw7xpydpkhxs35zgu450ymhzmtck0aryhls",
+      "base_weight": 132,
+      "confirmation_weight": 132,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1p22v6ncqsys9fh85gdmkakpe24x2zqfyp60z5q",
+      "base_weight": 18048,
+      "confirmation_weight": 15518,
+      "confirmation_ratio": 0.8598182624113475
+    },
+    {
+      "address": "gonka1p2959dx973hd57qsalxvesrcv649296x90ry76",
+      "base_weight": 87201,
+      "confirmation_weight": 83140,
+      "confirmation_ratio": 0.9534294331487024
+    },
+    {
+      "address": "gonka1p2lhgng7tcqju7emk989s5fpdr7k2c3ek6h26m",
+      "base_weight": 971,
+      "confirmation_weight": 971,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1p2t9xrr5qs8xxx7rayy37tjh7pvl0x4sdgnd8h",
+      "base_weight": 3411,
+      "confirmation_weight": 3411,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1p3jfqqnjuu20zyk5t5d9xhemys2z7zxrln5vv0",
+      "base_weight": 3823,
+      "confirmation_weight": 3823,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1p57jas3hm3gmdvh64z92ycr28z968j0fn6n6jd",
+      "base_weight": 3135,
+      "confirmation_weight": 3006,
+      "confirmation_ratio": 0.9588516746411483
+    },
+    {
+      "address": "gonka1p6wekfevflq2h4rx9jekc86qaqa4ussw8legsd",
+      "base_weight": 38702,
+      "confirmation_weight": 38306,
+      "confirmation_ratio": 0.9897679706475118
+    },
+    {
+      "address": "gonka1p8av4fdlefkwluhx864sw4h7nayytt6c7x9u43",
+      "base_weight": 228,
+      "confirmation_weight": 228,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1pd4dw77pux8rz63v7wqeyx2nlun874e2l4ycve",
+      "base_weight": 3611,
+      "confirmation_weight": 3611,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1pdk0x9w50zsym389jlkhp6skdzx480m2p8ymvc",
+      "base_weight": 3124,
+      "confirmation_weight": 3124,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1pf4z32nqz5ax7zsxsmf4tan8wsnp957y9t4qtt",
+      "base_weight": 2950,
+      "confirmation_weight": 2950,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1pj07u20jn9cx48r0jwen6evz7mrfj75t3argv4",
+      "base_weight": 7385,
+      "confirmation_weight": 7352,
+      "confirmation_ratio": 0.9955314827352743
+    },
+    {
+      "address": "gonka1pks9m29wqac2kxdj8v8acq58rjshh6u8y2a772",
+      "base_weight": 3224,
+      "confirmation_weight": 3224,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1pq5f5c4k8qn7k73qkzza460y435r3dusaxytys",
+      "base_weight": 2991,
+      "confirmation_weight": 2991,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1pvkv59e72vju2h7s9j3ex62c5xneqey350vpwn",
+      "base_weight": 30884,
+      "confirmation_weight": 30884,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1pwumgsfldkzspvpun6rgty0evpz47l9mwa79v9",
+      "base_weight": 3761,
+      "confirmation_weight": 3761,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1py2eckpy6nqu6uxnxzq8zdfwl533xewpca86sx",
+      "base_weight": 3656,
+      "confirmation_weight": 3656,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1pyvqmxs6rkv8sqpax42gkf9ffvlnqjcx0ht0va",
+      "base_weight": 3403,
+      "confirmation_weight": 3403,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1pzdzdgd3auppy7x8a73suxaucgjcutfevrwzjp",
+      "base_weight": 5465,
+      "confirmation_weight": 2567,
+      "confirmation_ratio": 0.46971637694419033
+    },
+    {
+      "address": "gonka1q96dv6st48490vtzx2pwuwkjg439dr4hg6dzjn",
+      "base_weight": 5397,
+      "confirmation_weight": 5397,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1qcamnqy86hqzcatvlgr78mvgmpcc25ms40pdj2",
+      "base_weight": 3507,
+      "confirmation_weight": 3507,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1qhzauckmv78r9wpsr6lvjku5g70hmktgv2ku7d",
+      "base_weight": 3664,
+      "confirmation_weight": 3664,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1qlqjyqpmmq4r3fa8tfner44z78728z8ndkgvcc",
+      "base_weight": 3780,
+      "confirmation_weight": 3531,
+      "confirmation_ratio": 0.9341269841269841
+    },
+    {
+      "address": "gonka1qlt90c4hxccgnuc478jaa3xl5klga84xzrvpda",
+      "base_weight": 5306,
+      "confirmation_weight": 5306,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1qpz3622ewmu42cu0l9gelga7wyet57m4pllwc9",
+      "base_weight": 3924,
+      "confirmation_weight": 3924,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1qraf3edrgj8j0jmm9p709p8jver4kfa5qm2dlw",
+      "base_weight": 239,
+      "confirmation_weight": 239,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1quxrzzy8dwhzpmsdql05nqdzj3u3n0syk4r6pr",
+      "base_weight": 3728,
+      "confirmation_weight": 3728,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1qvpct2fqwpfqhznwjqs498ggp7wyxjkd4mvxhz",
+      "base_weight": 3418,
+      "confirmation_weight": 3418,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1qvzmfwlcx663f6klq9050h0hs7neacy6ltyt0s",
+      "base_weight": 3050,
+      "confirmation_weight": 3050,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1qx3stahnpknaf8lq0kzdtedtxmq965hj9tp0jv",
+      "base_weight": 3388,
+      "confirmation_weight": 3388,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1qx3znmtpxqgmz3t4tgpdk68dsfxuccn6cxnp8s",
+      "base_weight": 561,
+      "confirmation_weight": 550,
+      "confirmation_ratio": 0.9803921568627451
+    },
+    {
+      "address": "gonka1qxy42sc078ut52ws06nsa5fyzcfjyx7a56lw84",
+      "base_weight": 3241,
+      "confirmation_weight": 3241,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1qyw37eedekdrhu9937k2ewvh5ql99qlmsv3nj4",
+      "base_weight": 6781,
+      "confirmation_weight": 6781,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1r288zwzcvw87qeyk7tdwe29nux2s4wxzustuk8",
+      "base_weight": 12821,
+      "confirmation_weight": 12821,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1r34p353cxrvxf3x29raz0x8axflen82a04env4",
+      "base_weight": 43709,
+      "confirmation_weight": 40153,
+      "confirmation_ratio": 0.9186437575785308
+    },
+    {
+      "address": "gonka1r4cynx8smndx0vc3j8h0x8ld8h9wyzzs73cxye",
+      "base_weight": 3683,
+      "confirmation_weight": 3683,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1r4qetzmw4g3aenwtcxpdm6l42aeq5gzwqltn39",
+      "base_weight": 488,
+      "confirmation_weight": 488,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1r4zuhduduwqzyw4a5y5y5aw57sj9jl56qpp7pk",
+      "base_weight": 3510,
+      "confirmation_weight": 3510,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1r9u4nyprt7ym64pdea4a7wpjf446c0zsmphqx9",
+      "base_weight": 3430,
+      "confirmation_weight": 3430,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1rdarkrtrfnfcvrnf58jyndccqj0r4k630n38rh",
+      "base_weight": 7569,
+      "confirmation_weight": 7569,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1rk43zfsxe7tefa88qh3t7wl3dvjwn3hq22njc4",
+      "base_weight": 3248,
+      "confirmation_weight": 3248,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1rmr4x8lyw76gzuyzta68gj965zfa00gzh2aszz",
+      "base_weight": 181,
+      "confirmation_weight": 164,
+      "confirmation_ratio": 0.9060773480662984
+    },
+    {
+      "address": "gonka1rn5nud8367cnspgas0dmtq2plxkacjsttqtdy8",
+      "base_weight": 1729,
+      "confirmation_weight": 1729,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1rpedugp4rhy989wfg8tr5ux7k6d4fhkjlqk234",
+      "base_weight": 3454,
+      "confirmation_weight": 3454,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1rpszx3te4396yyplpl7lmcqngcwtk5vw0t57ym",
+      "base_weight": 3750,
+      "confirmation_weight": 3750,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1rrmf3s6m7rh3plqn0xam5c38xsl9wwvrtjzr48",
+      "base_weight": 3436,
+      "confirmation_weight": 3436,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1rs07h66nfduhnf5qg7u968zqumragmmacuand8",
+      "base_weight": 3574,
+      "confirmation_weight": 3574,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1rss07hzdm9d3y45fg3s3rnxjgzs26yt0h7khs6",
+      "base_weight": 3728,
+      "confirmation_weight": 3728,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1rt963v04mgt43ju2smuakde99pv7wscy5yxnte",
+      "base_weight": 3316,
+      "confirmation_weight": 3316,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1rtylvt6ylcdphuez6eqerj7d7pv7dc3kh6yvzc",
+      "base_weight": 3027,
+      "confirmation_weight": 3027,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1rzchltn9xn5ysur4c6x89xvtuuddzccvt8zqrw",
+      "base_weight": 3357,
+      "confirmation_weight": 3299,
+      "confirmation_ratio": 0.9827226690497468
+    },
+    {
+      "address": "gonka1s5997zeltdrwfc35pzzzznhk3908valhlnc76g",
+      "base_weight": 166,
+      "confirmation_weight": 166,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1s5vtmnn8tqvqfh7gd9hv48kkt2t4mkh7s85zh6",
+      "base_weight": 23647,
+      "confirmation_weight": 11964,
+      "confirmation_ratio": 0.5059415570685499
+    },
+    {
+      "address": "gonka1s5ysllxfjd9gglayqe3zpqfzsr4juq9ztzr78a",
+      "base_weight": 3024,
+      "confirmation_weight": 3024,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1scl6c3zk73p920m83r2lndljprz68rjepez6u3",
+      "base_weight": 3562,
+      "confirmation_weight": 3562,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1skdtv4vlkwgcnqel2e48vvquhp40mq83m2yjl7",
+      "base_weight": 3297,
+      "confirmation_weight": 3297,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1sn2fuds6qh5dhrdp7afdyepmr6lcpwvsuwzlye",
+      "base_weight": 3449,
+      "confirmation_weight": 3449,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1sskwvat6wk6sdjjg87ne2nhexdyznxntu07vzh",
+      "base_weight": 3316,
+      "confirmation_weight": 3316,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1sszyf9vva7xvyk84fnc7zwk0gde3avrhstp8yq",
+      "base_weight": 34331,
+      "confirmation_weight": 34331,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1strn82prjujtuh0dkpt024a4j49qgf37dq83dn",
+      "base_weight": 3409,
+      "confirmation_weight": 3409,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1svynlfqqsxzuxfm67lgy986438h6l2u8tz4clj",
+      "base_weight": 3626,
+      "confirmation_weight": 3458,
+      "confirmation_ratio": 0.9536679536679536
+    },
+    {
+      "address": "gonka1sw7d7r42hqwgxz4ln2x4p4pjqxgejwqnxxzj3f",
+      "base_weight": 3518,
+      "confirmation_weight": 3518,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1t0gevkpnxe8000ke344zuhf5ljwefmdxnfzp0g",
+      "base_weight": 4011,
+      "confirmation_weight": 3879,
+      "confirmation_ratio": 0.9670905011219147
+    },
+    {
+      "address": "gonka1t4jkhfkwexdz6rm95rdd9qg2905uwd59jc7yyt",
+      "base_weight": 3837,
+      "confirmation_weight": 3817,
+      "confirmation_ratio": 0.9947875944748501
+    },
+    {
+      "address": "gonka1t4xjvjtrr6fkw50d0mqz93004jh52x62apdlqj",
+      "base_weight": 238,
+      "confirmation_weight": 190,
+      "confirmation_ratio": 0.7983193277310925
+    },
+    {
+      "address": "gonka1t8x0m85qvyfzvyevwrj2m28ytf6w3kmlf5r7ez",
+      "base_weight": 3150,
+      "confirmation_weight": 3150,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ta39vdtx4qmlwpvmpjyajn5yulflf0ye2nu4m4",
+      "base_weight": 3733,
+      "confirmation_weight": 3636,
+      "confirmation_ratio": 0.9740155371015269
+    },
+    {
+      "address": "gonka1thdyumjevc50uf822fzk6ypmychmvsdqu6wnnz",
+      "base_weight": 3663,
+      "confirmation_weight": 3663,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1tpvcpcmmqcku5g53tv2q4wehgqw3nmeq3jk4vn",
+      "base_weight": 3535,
+      "confirmation_weight": 3535,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1tqr0yuykhd4j4wgzdzng46rd22c9jlfuxkz238",
+      "base_weight": 3699,
+      "confirmation_weight": 3699,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1trz6e3rczlp4ma749v8zk6xng9jmcnrvnwv4rh",
+      "base_weight": 376,
+      "confirmation_weight": 376,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1tvgem50n2xna9apg29wm0ts5rjmjxj0zv23t69",
+      "base_weight": 3519,
+      "confirmation_weight": 3519,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1tx980hp394dfn80rut6gr3j5yujz7wdl08dups",
+      "base_weight": 12753,
+      "confirmation_weight": 12753,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1u4gtnwh0hvzlyvran3l7my7hr883ej367ed80r",
+      "base_weight": 12991,
+      "confirmation_weight": 12991,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1u5t8ue2699e9z92kytnxys2l0eehywsxeqvnnx",
+      "base_weight": 3419,
+      "confirmation_weight": 3419,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1u60q4n3ymcglvhglylchpyvc04kvvurl967mgk",
+      "base_weight": 28917,
+      "confirmation_weight": 28917,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1u7l9jg4krgl8kpu9lc2ml8hscjhmyrgtv6nd2q",
+      "base_weight": 3397,
+      "confirmation_weight": 3397,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1u7pmx5k2s0fj37pge77vxyt2qn4ja8jjsgkl3d",
+      "base_weight": 131,
+      "confirmation_weight": 122,
+      "confirmation_ratio": 0.9312977099236641
+    },
+    {
+      "address": "gonka1u88dwqlx6ew6mhg0pp3wtjaf9d590w2z8706cu",
+      "base_weight": 3874,
+      "confirmation_weight": 3857,
+      "confirmation_ratio": 0.995611770779556
+    },
+    {
+      "address": "gonka1u894qk409f4rt7fta590n7fu6szsu6s8nqq0dj",
+      "base_weight": 3435,
+      "confirmation_weight": 3435,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1u9832k7znn5k4an7a9ad8nmej0jswc7ep20q3n",
+      "base_weight": 2921,
+      "confirmation_weight": 2921,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1udx48lyqzrc2ygpkzjq6wthh3ejm6x5cytvxjh",
+      "base_weight": 3629,
+      "confirmation_weight": 3629,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ujfwdfe0tq667vt5sz2pus524zpjveedp4tkj2",
+      "base_weight": 6560,
+      "confirmation_weight": 6339,
+      "confirmation_ratio": 0.9663109756097561
+    },
+    {
+      "address": "gonka1ujskhylfq7xqzvanuy90fm640zf459x0qtgtxy",
+      "base_weight": 3278,
+      "confirmation_weight": 3278,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1uk73fw4tnfv9rfdeekxycvt0v8cncr64syejra",
+      "base_weight": 2940,
+      "confirmation_weight": 2940,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1un2c9f66mg2g6xcpmulq9tqfs3vjd7nn0ftjs5",
+      "base_weight": 122,
+      "confirmation_weight": 122,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1urf86dzpmgx44afh32ug7yy3x6hw86gpm9te00",
+      "base_weight": 3652,
+      "confirmation_weight": 3652,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1usa7alwmkwrvsu22fg4p8k2ftan35glprkkx4z",
+      "base_weight": 3098,
+      "confirmation_weight": 3098,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ut2k5s0jgnwx09nrkzvuprcd58m3afumcv87jm",
+      "base_weight": 3567,
+      "confirmation_weight": 3567,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ut2pkphww74zzeyadhs7u7s6k9rrcmfrnzd6y6",
+      "base_weight": 5018,
+      "confirmation_weight": 5018,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1uup559m63mjcq6wyewff2su0e2wv5lsyyrcrll",
+      "base_weight": 3269,
+      "confirmation_weight": 3200,
+      "confirmation_ratio": 0.9788926277148975
+    },
+    {
+      "address": "gonka1uw0kpk6hcmm0sh05l27sq6m5max7pg0n2ptsuk",
+      "base_weight": 3269,
+      "confirmation_weight": 3269,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1uwknfekug2ykhygjpfy5n7uc8l6naxz267dgsw",
+      "base_weight": 621,
+      "confirmation_weight": 621,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1v0td7x4ndxhveg50vzp6nkz4s25qy2wpvrxm32",
+      "base_weight": 12214,
+      "confirmation_weight": 6220,
+      "confirmation_ratio": 0.5092516784018339
+    },
+    {
+      "address": "gonka1v5ggga7lslfg2e57m9anxud40v2s4t9dw8yj68",
+      "base_weight": 16897,
+      "confirmation_weight": 12215,
+      "confirmation_ratio": 0.7229093921997988
+    },
+    {
+      "address": "gonka1v5k8fqqfc0v798gm8svcv6tczppvegsetw4mfc",
+      "base_weight": 2755,
+      "confirmation_weight": 2755,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1v765pascdp3v6qqtpdrcqm8qwdwq4hxa85gu5z",
+      "base_weight": 3626,
+      "confirmation_weight": 3626,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1v8z57yg47n8h4zveyj4cdpn0ll8k9zpcm7egkv",
+      "base_weight": 3666,
+      "confirmation_weight": 3666,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1vdw6tst3lelc84garssnnjzx7fjpkja2wzpxe8",
+      "base_weight": 5491,
+      "confirmation_weight": 5003,
+      "confirmation_ratio": 0.9111272992169004
+    },
+    {
+      "address": "gonka1vjshzxh3sfam2xh0f7vzz4klrv5pkq4zutk8qt",
+      "base_weight": 43573,
+      "confirmation_weight": 40288,
+      "confirmation_ratio": 0.9246092763867533
+    },
+    {
+      "address": "gonka1vkh8e2uqk9mdw0ql83g0p4ge0wmqstcasulngn",
+      "base_weight": 180,
+      "confirmation_weight": 136,
+      "confirmation_ratio": 0.7555555555555555
+    },
+    {
+      "address": "gonka1vmhd38lxl68lm76755u4xdxp5wqm646a2hasze",
+      "base_weight": 3593,
+      "confirmation_weight": 3593,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1vn6hk34wme5xvqzjmm26u9snkxg7nqd490gmwq",
+      "base_weight": 3537,
+      "confirmation_weight": 3537,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1vnmmnq4x9f7d3kume6xq2fh8x3mdye25gclzln",
+      "base_weight": 3707,
+      "confirmation_weight": 3707,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1vrrsqx454f04dmadju83dps8742lh0klrjq05n",
+      "base_weight": 2055,
+      "confirmation_weight": 2055,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1vwsp87trl60t4g67fa677k7d7jztuc3g4qjc3w",
+      "base_weight": 7285,
+      "confirmation_weight": 3910,
+      "confirmation_ratio": 0.5367192862045299
+    },
+    {
+      "address": "gonka1w0vl46tr786vdtgtk5fyadnsqtl8pyc8cf7txy",
+      "base_weight": 3264,
+      "confirmation_weight": 3264,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1w2pxkv4v6r5h6sdvges287l2g5rsd3r4x77080",
+      "base_weight": 367,
+      "confirmation_weight": 305,
+      "confirmation_ratio": 0.8310626702997275
+    },
+    {
+      "address": "gonka1w50e3hn86mt8gmaknecnr4mez0j94vlw04lcjq",
+      "base_weight": 3554,
+      "confirmation_weight": 3554,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1w6wwv3wq25p8qge4lqsnfzs8lsd3s8ty6au65p",
+      "base_weight": 158408,
+      "confirmation_weight": 158408,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1wcqxjxzjsfwvaxl3l24qzemjlf0e8nextxhv8j",
+      "base_weight": 3666,
+      "confirmation_weight": 3666,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1wjxkarkm69harhu6h77n56slpqmjg6ygarf4tl",
+      "base_weight": 3169,
+      "confirmation_weight": 3169,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1wnhd4uqvf3k38av7m9s3ssdzu0kvqskmes69gu",
+      "base_weight": 5388,
+      "confirmation_weight": 5388,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1wpar5p0kmn5cwwn5awzjeycgt6rkr58723fttn",
+      "base_weight": 3749,
+      "confirmation_weight": 3749,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1wrcr9gxu2r94chjsuk3wpcqefsv7ts0rnc94ve",
+      "base_weight": 2962,
+      "confirmation_weight": 2962,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1wwx6nhqe7xlyvqjs0r3wj767xaurcucvz0npmn",
+      "base_weight": 248,
+      "confirmation_weight": 248,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1x2lalvrn6cucvzwfcd5cwwhggfuxqckw8k0zrq",
+      "base_weight": 25486,
+      "confirmation_weight": 23208,
+      "confirmation_ratio": 0.9106175939731618
+    },
+    {
+      "address": "gonka1x3wd5ypslj50nk9cvs72e3re9mfcdpcqwhnulj",
+      "base_weight": 3542,
+      "confirmation_weight": 3542,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1x4wafrl70272pzg3897zzefexwtmeuyar7tsll",
+      "base_weight": 3353,
+      "confirmation_weight": 3353,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1x8pupvvcgcn00kguy9umycj98qgqehwlxt6l93",
+      "base_weight": 3655,
+      "confirmation_weight": 3655,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1x9qndq86jt6x8r5pqx4hlx92rl0x3qu2hn2d3r",
+      "base_weight": 3309,
+      "confirmation_weight": 3309,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1xcjc32p5g72gc4tjxsm890star2l7w2g8n67w6",
+      "base_weight": 3698,
+      "confirmation_weight": 3698,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1xcvj6xlqy7p7fzyne5jqrnz96fa4xfh35vymwt",
+      "base_weight": 3758,
+      "confirmation_weight": 3708,
+      "confirmation_ratio": 0.9866950505588079
+    },
+    {
+      "address": "gonka1xec9u9kczf7jckvtxgalghsfcnk938h2ng9flq",
+      "base_weight": 3391,
+      "confirmation_weight": 3244,
+      "confirmation_ratio": 0.956649955765261
+    },
+    {
+      "address": "gonka1xg25gmn8uzeyzqqrchx6mfz379mvg43zsvj0y3",
+      "base_weight": 1986,
+      "confirmation_weight": 1571,
+      "confirmation_ratio": 0.7910372608257804
+    },
+    {
+      "address": "gonka1xkk2g9t0t7euahr5wtjerv7tng3pnrcl0h3gcz",
+      "base_weight": 3508,
+      "confirmation_weight": 3503,
+      "confirmation_ratio": 0.9985746864310148
+    },
+    {
+      "address": "gonka1xlvxvzec4n4xn8mjyj88jrg7zlkmfqy9uglucu",
+      "base_weight": 3615,
+      "confirmation_weight": 3615,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1xrcdrdjy0s0e5nhy6nw3tcm9vrzn347qtct4p2",
+      "base_weight": 3845,
+      "confirmation_weight": 3845,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1xspavhncfmlpsllpfajs3r5623a4s8tcumrmwa",
+      "base_weight": 3189,
+      "confirmation_weight": 3189,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1xuk3ganuhygvpge340sfepuwlr89s50fytlx2p",
+      "base_weight": 3825,
+      "confirmation_weight": 3825,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1xycg2mc0ktaz4372q4ln3f0thefk86shhguk0w",
+      "base_weight": 3558,
+      "confirmation_weight": 3558,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1xyj2jlq36rhauw7lx6zwmj26dregc7qqd660vz",
+      "base_weight": 289,
+      "confirmation_weight": 289,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1y2e6vzpws7dguken363g9zfs3835l7k3m2p8x0",
+      "base_weight": 3613,
+      "confirmation_weight": 3613,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1y3r32jhy6s4ge2sl5ly5s90gc0r9d2n4wmzvu9",
+      "base_weight": 330,
+      "confirmation_weight": 330,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1y46v988rv03mdn2c320fxtle6lramzk4nf8s6r",
+      "base_weight": 3480,
+      "confirmation_weight": 3379,
+      "confirmation_ratio": 0.9709770114942529
+    },
+    {
+      "address": "gonka1y58p9p64g0hu6uct73qhnpwlgum9t2fjjqmu4j",
+      "base_weight": 3168,
+      "confirmation_weight": 3168,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1y6g6xx6lyp3gdnyq7k9tm9fa7ykzjdx68hyzpx",
+      "base_weight": 3647,
+      "confirmation_weight": 3647,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1y95qr73kms3zv5ju0kxtu58ksxdyrkyz8m0430",
+      "base_weight": 92456,
+      "confirmation_weight": 92456,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1y9vdzmy84uy9c9dgqx8adnusg3ssv7wjmscga8",
+      "base_weight": 3367,
+      "confirmation_weight": 3367,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1yaqxj5hxmme0q7m2wutngne0fdyaajv83p558f",
+      "base_weight": 3567,
+      "confirmation_weight": 3543,
+      "confirmation_ratio": 0.9932716568544996
+    },
+    {
+      "address": "gonka1yk34z38t92jzjgq2ga7tkfpj07sf4ss3tj6n2m",
+      "base_weight": 1661,
+      "confirmation_weight": 1661,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ylhpz2dd9f6x6apkzr773yw0kaagkhpaph86qn",
+      "base_weight": 3500,
+      "confirmation_weight": 3500,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1yn54kaefrf7sjk66c74gqap0mquzjqvthsyhwe",
+      "base_weight": 3456,
+      "confirmation_weight": 3456,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1ypy2ygsa7se9lrcwxlstgwsy0lfged0kg8ft95",
+      "base_weight": 3420,
+      "confirmation_weight": 3420,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1yw3ggwwftvp2u3vt9l5hcyqftkd05nu4j3h7sr",
+      "base_weight": 3835,
+      "confirmation_weight": 3835,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1yysfdney9ayqhgd8e03zdkhqte3pr09zzevdrq",
+      "base_weight": 1156,
+      "confirmation_weight": 1081,
+      "confirmation_ratio": 0.9351211072664359
+    },
+    {
+      "address": "gonka1z4ldfav9tl7x3w9aqfry89zd0kt7sa2lhff6te",
+      "base_weight": 68429,
+      "confirmation_weight": 65078,
+      "confirmation_ratio": 0.9510295342617896
+    },
+    {
+      "address": "gonka1z7h4mzz5kkcydj4l6lzr9j73x49dlcq84mmkrv",
+      "base_weight": 32906,
+      "confirmation_weight": 32906,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1z8dh5kqdn2nnsg527qawy58ca5fme38xffq7ah",
+      "base_weight": 8445,
+      "confirmation_weight": 7496,
+      "confirmation_ratio": 0.8876258140911782
+    },
+    {
+      "address": "gonka1zaklf2yedw6my8lw6vt797vzpn67qeusj5a6zl",
+      "base_weight": 3594,
+      "confirmation_weight": 3594,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1zepcpcnw6qa45k38muhgavzflelun6rh5hu35k",
+      "base_weight": 3572,
+      "confirmation_weight": 3572,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1zjajt7pt4tx0djf9r7gksur320gug5e9ymqkaf",
+      "base_weight": 2945,
+      "confirmation_weight": 2929,
+      "confirmation_ratio": 0.9945670628183362
+    },
+    {
+      "address": "gonka1zkegnzhzcyeu9m74f8907tg5ga2dyhxnfuxm0w",
+      "base_weight": 155,
+      "confirmation_weight": 155,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1zkmn95dkr6kpt7vaqc4vdues0q4f72rttcfxq6",
+      "base_weight": 3356,
+      "confirmation_weight": 3356,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1zmx4cwayvhf8hevcu6am0sk8ul5trckc2uftmp",
+      "base_weight": 3387,
+      "confirmation_weight": 3387,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1zn4ey6xqym4vzr6s8trtu65n9wez648fysxz67",
+      "base_weight": 3226,
+      "confirmation_weight": 3226,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1zqxg52qngwtgzgnrvljdwcwt9q0jz9r2djkpyj",
+      "base_weight": 3566,
+      "confirmation_weight": 3566,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1zrmra5s53f6pgzxx89znkn5k0duwsksr2xuzke",
+      "base_weight": 3396,
+      "confirmation_weight": 3396,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1zrnrd7zcqnhjytqa8zsg63slxt2g45ctlqy3fm",
+      "base_weight": 3138,
+      "confirmation_weight": 3138,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1zv89w02sdfzwy74s9vcthk38dnfsw36s4h7s93",
+      "base_weight": 5705,
+      "confirmation_weight": 5705,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1zvuzj7ya9zafw309prasd0r4jhykf47mhcpp3x",
+      "base_weight": 4025,
+      "confirmation_weight": 4025,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1zw680tan4k6uwklyq6eedmga8ew85ys4arqkdg",
+      "base_weight": 3384,
+      "confirmation_weight": 3384,
+      "confirmation_ratio": 1.0
+    },
+    {
+      "address": "gonka1zzkxnpq2txntwh5eu49jk67x42yh8wystnkamy",
+      "base_weight": 3580,
+      "confirmation_weight": 3580,
+      "confirmation_ratio": 1.0
+    }
+  ]
+}

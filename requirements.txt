@@ -1,0 +1,4 @@
+# Python dependencies for CPoC compensation analysis
+
+# Environment variable management
+python-dotenv>=1.0.0
