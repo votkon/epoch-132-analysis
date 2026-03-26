@@ -393,11 +393,87 @@
         }
       ],
       "vesting_epochs": "180"
+    },
+    {
+      "@type": "/cosmos.distribution.v1beta1.MsgCommunityPoolSpend",
+      "authority": "gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33",
+      "recipient": "gonka197hqnwcl30x4js3egvaujjmfknlxy7rmfw3y6k",
+      "amount": [
+        {
+          "denom": "ngonka",
+          "amount": "2500000000000"
+        }
+      ]
+    },
+    {
+      "@type": "/cosmos.distribution.v1beta1.MsgCommunityPoolSpend",
+      "authority": "gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33",
+      "recipient": "gonka12jaf7m4eysyqt32mrgarum6z96vt55tckvcleq",
+      "amount": [
+        {
+          "denom": "ngonka",
+          "amount": "100000000000"
+        }
+      ]
+    },
+    {
+      "@type": "/cosmos.distribution.v1beta1.MsgCommunityPoolSpend",
+      "authority": "gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33",
+      "recipient": "gonka170gvlkfx4vg267y7mx0d5nexlf3lxs8nktjw75",
+      "amount": [
+        {
+          "denom": "ngonka",
+          "amount": "100000000000"
+        }
+      ]
+    },
+    {
+      "@type": "/cosmos.distribution.v1beta1.MsgCommunityPoolSpend",
+      "authority": "gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33",
+      "recipient": "gonka1uvk3w9sswd8nnzt29yjyw94vwmuq6g6h8a2fr7",
+      "amount": [
+        {
+          "denom": "ngonka",
+          "amount": "100000000000"
+        }
+      ]
+    },
+    {
+      "@type": "/cosmos.distribution.v1beta1.MsgCommunityPoolSpend",
+      "authority": "gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33",
+      "recipient": "gonka1ss36q35zmqhpj83vctedd25s34qz7d5vspahay",
+      "amount": [
+        {
+          "denom": "ngonka",
+          "amount": "100000000000"
+        }
+      ]
+    },
+    {
+      "@type": "/cosmos.distribution.v1beta1.MsgCommunityPoolSpend",
+      "authority": "gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33",
+      "recipient": "gonka1ajxyae8vgzlh3t6frq64e7vj3fnga7vuxt0zhf",
+      "amount": [
+        {
+          "denom": "ngonka",
+          "amount": "100000000000"
+        }
+      ]
+    },
+    {
+      "@type": "/cosmos.distribution.v1beta1.MsgCommunityPoolSpend",
+      "authority": "gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33",
+      "recipient": "gonka1d5nn7u0hq0pumgmfxk95nj5h3zkuskkdh96dzd",
+      "amount": [
+        {
+          "denom": "ngonka",
+          "amount": "100000000000"
+        }
+      ]
     }
   ],
   "metadata": "https://github.com/votkon/epoch-132-analysis",
-  "deposit": "10000000000ngonka",
-  "title": "CPoC Bug Compensation for Epochs 132-133",
-  "summary": "Compensation for 43 participants affected by CPoC bug in epochs 132-133. Total: 24806.54 GONKA over 180 epochs vesting. Full analysis: https://github.com/votkon/epoch-132-analysis",
-  "expedited": false
+  "deposit": "50000000ngonka",
+  "title": "Epochs 132-133 compensation payout from gov module",
+  "summary": "Distribute compensation for CPoC bug affected participants in epochs 132-133."
 }
